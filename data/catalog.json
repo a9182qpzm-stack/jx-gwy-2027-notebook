@@ -1,0 +1,868 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-16T14:34:19+08:00",
+  "public_only_no_personal_data": true,
+  "modules": [
+    {
+      "id": "political_theory",
+      "name": "政治理论",
+      "target_seconds_per_q": 40,
+      "priority": "high"
+    },
+    {
+      "id": "common_sense",
+      "name": "常识判断",
+      "target_seconds_per_q": 35,
+      "priority": "medium"
+    },
+    {
+      "id": "verbal",
+      "name": "言语理解与表达",
+      "target_seconds_per_q": 50,
+      "priority": "high"
+    },
+    {
+      "id": "quantitative",
+      "name": "数量关系",
+      "target_seconds_per_q": 75,
+      "priority": "medium"
+    },
+    {
+      "id": "reasoning",
+      "name": "判断推理",
+      "target_seconds_per_q": 55,
+      "priority": "high"
+    },
+    {
+      "id": "data_analysis",
+      "name": "资料分析",
+      "target_seconds_per_q": 70,
+      "priority": "high"
+    }
+  ],
+  "error_taxonomy": [
+    "概念不清",
+    "审题失误",
+    "方法低效",
+    "计算失误",
+    "时间不足",
+    "政治理论记忆偏差",
+    "逻辑链断裂",
+    "语境与搭配偏差",
+    "粗心看错选项"
+  ],
+  "phases": [
+    {
+      "id": "phase_1_diagnosis_and_foundation",
+      "name": "第一阶段：摸底诊断与核心模块筑基",
+      "estimated_window": "2026年12月上旬 — 2027年1月上旬（约4周）",
+      "goals": [
+        "完成初次行测六大模块水平诊断，建立个人基线数据（正确率+单题耗时）",
+        "打通资料分析速算、判断推理高频规律、言语理解主旨/逻辑填空基础方法",
+        "建立政治理论与江西本土时政日常积累节奏（每日15分钟碎片记忆）",
+        "启动申论审题与归纳概括基础训练（每周1道江西真题小题）"
+      ]
+    },
+    {
+      "id": "phase_2_speed_and_weakness",
+      "name": "第二阶段：薄弱专项突破与做题提速",
+      "estimated_window": "2027年1月中旬 — 2027年2月中旬（约4-5周）",
+      "goals": [
+        "依据2027官方公告确认报考岗位与申论卷别（省市/县乡/行政执法），校准训练侧重",
+        "针对错题本高频薄弱知识点开展专项刷题，压降单题耗时至目标阈值内",
+        "数量关系精选必拿分题型（工程、利润、比例、几何、容斥），形成考场取舍策略",
+        "申论强化综合分析、提出对策与贯彻执行公文写作，坚持原始答案+二次重写迭代"
+      ]
+    },
+    {
+      "id": "phase_3_real_papers_and_essays",
+      "name": "第三阶段：历年真题套卷与申论全真精练",
+      "estimated_window": "2027年2月下旬 — 2027年3月上旬（约2-3周）",
+      "goals": [
+        "周末严格按120分钟/150分钟全真模考近5年江西省考及联考真题套卷",
+        "固化行测考场做题顺序与时间分配方案",
+        "申论完成大作文立意框架库与江西高质量发展/基层治理高频素材库"
+      ]
+    },
+    {
+      "id": "phase_4_sprint_and_review",
+      "name": "第四阶段：错题清零、时政押点与考前调适",
+      "estimated_window": "考前1-2周（按官方笔试时间动态锁定）",
+      "goals": [
+        "错题本全量间隔复习清零，不再盲目刷偏题怪题",
+        "集中复盘2026年全年至2027年初全国及江西重磅时政（含2027江西两会与全国两会视考期而定）",
+        "保持每日手感热身，调整作息与考场心态"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "MOCK-XC-TARGET-20261210-V1",
+      "title": "针对性提速与薄弱突破专项卷（主攻资料两期比重/百化分·数量赋值·类比二级辨析）",
+      "bank_type": "mock",
+      "is_original_mock": true,
+      "source_note": "依据初次水平诊断（80%，869s）定制生成的原创专项模拟题：定向解决资料分析耗时高（均速133.7s）与两期比重陷阱、数量赋值提速、语句排序捆绑提速及政治理论/类比薄弱点。",
+      "recommended_time_minutes": 10,
+      "total_questions": 10,
+      "coverage_note": "资料分析3题 + 政治理论2题 + 判断推理2题 + 数量关系2题 + 言语排序1题",
+      "questions": [
+        {
+          "question_id": "TARG-20261210-01",
+          "order": 1,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "political_theory",
+          "module_name": "政治理论",
+          "question_type": "重要会议与文件",
+          "target_seconds": 35,
+          "material_id": "",
+          "material": "",
+          "stem": "“十五五”规划纲要明确了未来五年经济社会发展的七大主要目标与重大战略任务。其中，位居“十五五”时期七大主要目标之首的是：",
+          "options": {
+            "A": "高质量发展取得显著成效",
+            "B": "科技自立自强水平大幅提高",
+            "C": "国家安全屏障更加巩固",
+            "D": "人民生活品质不断提高"
+          }
+        },
+        {
+          "question_id": "TARG-20261210-02",
+          "order": 2,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "political_theory",
+          "module_name": "政治理论",
+          "question_type": "时政政治",
+          "target_seconds": 35,
+          "material_id": "",
+          "material": "",
+          "stem": "2026年中央在推进现代化基础设施体系建设中明确提出规划建设“六张网”，作为夯实中国式现代化战略底座的关键之策。下列完全属于这“六张网”范畴的一组是：",
+          "options": {
+            "A": "水网、新型电网、算力网、新一代通信网、城市地下管网、物流网",
+            "B": "高铁网、水网、煤炭运输网、政务内网、城市地下管网、物流网",
+            "C": "水网、传统电网、跨境电商网、新一代通信网、社区网格网、物流网",
+            "D": "星链网、水网、新型电网、算力网、农村公路网、金融支付网"
+          }
+        },
+        {
+          "question_id": "TARG-20261210-03",
+          "order": 3,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "verbal",
+          "module_name": "言语理解与表达",
+          "question_type": "语句排序",
+          "target_seconds": 50,
+          "material_id": "",
+          "material": "",
+          "stem": "将以下6个句子重新排列，语序正确的是：\n① 然而，当考核指标过度向“留痕数量”倾斜时，台账本身反而异化成了新的负担。\n② 基层台账设立的初衷，是为了厘清工作底数、提升治理精细度。\n③ 破解这一悖论，关键在于推进“一表同享”与考核瘦身，让干部从纸面回归现场。\n④ 不少基层干部不得不耗费大量精力应付多头填表与重复报送。\n⑤ 因此，评判基层工作实绩，应多看群众口碑与问题解决率，少看台账厚薄。\n⑥ 久而久之，便出现了“台账越厚、服务越薄”的治理悖论。",
+          "options": {
+            "A": "②①④⑥③⑤",
+            "B": "④⑥③②①⑤",
+            "C": "②④①③⑥⑤",
+            "D": "④①⑥②③⑤"
+          }
+        },
+        {
+          "question_id": "TARG-20261210-04",
+          "order": 4,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "reasoning",
+          "module_name": "判断推理",
+          "question_type": "类比推理",
+          "target_seconds": 35,
+          "material_id": "",
+          "material": "",
+          "stem": "石材 : 刻刀 : 浮雕",
+          "options": {
+            "A": "木材 : 刨子 : 屏风",
+            "B": "棋谱 : 棋盘 : 围棋",
+            "C": "煤炭 : 锅炉 : 蒸汽",
+            "D": "图纸 : 塔吊 : 大厦"
+          }
+        },
+        {
+          "question_id": "TARG-20261210-05",
+          "order": 5,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "reasoning",
+          "module_name": "判断推理",
+          "question_type": "逻辑判断",
+          "target_seconds": 45,
+          "material_id": "",
+          "material": "",
+          "stem": "一项针对社区老年人的调查显示，每周前往社区图书馆借阅并阅读纸质书籍3次以上的老年人，其记忆力测试得分明显高于极少去图书馆的同龄人。研究人员据此认为：经常去社区图书馆阅读纸质书籍能够有效延缓老年人记忆力衰退。\n以下哪项如果为真，最能削弱研究人员的上述结论？",
+          "options": {
+            "A": "社区图书馆紧邻社区公园，不少老年人去图书馆途中会顺便散步",
+            "B": "只有记忆力和认知功能本身保持较好的老年人，才具备持续阅读纸质书的精力与习惯",
+            "C": "部分视力不佳的老年人更倾向于通过收听有声书获取资讯",
+            "D": "近年来该社区图书馆新增了不少养生保健类纸质图书"
+          }
+        },
+        {
+          "question_id": "TARG-20261210-06",
+          "order": 6,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "quantitative",
+          "module_name": "数量关系",
+          "question_type": "工程问题",
+          "target_seconds": 55,
+          "material_id": "",
+          "material": "",
+          "stem": "某档案馆开展历史卷宗数字化录入，甲、乙、丙三名专员的录入效率之比为 3 : 4 : 5。现由甲、乙两人合作6小时，恰好完成了全部卷宗的 7/10；随后甲、乙转岗，剩余卷宗改由丙单独录入。问丙还需要多少小时才能全部录完？",
+          "options": {
+            "A": "3.0小时",
+            "B": "3.6小时",
+            "C": "4.0小时",
+            "D": "4.5小时"
+          }
+        },
+        {
+          "question_id": "TARG-20261210-07",
+          "order": 7,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "quantitative",
+          "module_name": "数量关系",
+          "question_type": "经济利润",
+          "target_seconds": 55,
+          "material_id": "",
+          "material": "",
+          "stem": "某文创店购进一批景德镇陶瓷茶具，按50%的利润率定价销售。售出总数的80%后，为回笼资金，将剩余茶具按原定价的六折清仓并全部售完。问该批茶具最终的实际利润率为：",
+          "options": {
+            "A": "35%",
+            "B": "38%",
+            "C": "40%",
+            "D": "42%"
+          }
+        },
+        {
+          "question_id": "TARG-20261210-08",
+          "order": 8,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "data_analysis",
+          "module_name": "资料分析",
+          "question_type": "增长量",
+          "target_seconds": 45,
+          "material_id": "TARG-MAT-01",
+          "material": "【原创模拟统计材料】2026年全年，某省高新技术产业实现增加值6300亿元，同比增长16.7%；全省规模以上工业增加值同比增长8.2%。其中，高新技术产业中的新能源装备制造业实现增加值1890亿元，同比增长25.0%，占全省高新技术产业增加值的比重为30.0%。此外，全年该省技术合同成交额达2200亿元，同比增长10.0%。",
+          "stem": "2026年全年，该省新能源装备制造业增加值同比增加了多少亿元？",
+          "options": {
+            "A": "356亿元",
+            "B": "378亿元",
+            "C": "420亿元",
+            "D": "472.5亿元"
+          }
+        },
+        {
+          "question_id": "TARG-20261210-09",
+          "order": 9,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "data_analysis",
+          "module_name": "资料分析",
+          "question_type": "比重问题",
+          "target_seconds": 45,
+          "material_id": "TARG-MAT-01",
+          "material": "【原创模拟统计材料】2026年全年，某省高新技术产业实现增加值6300亿元，同比增长16.7%；全省规模以上工业增加值同比增长8.2%。其中，高新技术产业中的新能源装备制造业实现增加值1890亿元，同比增长25.0%，占全省高新技术产业增加值的比重为30.0%。此外，全年该省技术合同成交额达2200亿元，同比增长10.0%。",
+          "stem": "2026年全年，该省新能源装备制造业增加值占全省高新技术产业增加值的比重与上年相比：",
+          "options": {
+            "A": "上升了约2.0个百分点",
+            "B": "下降了约2.0个百分点",
+            "C": "上升了约8.3个百分点",
+            "D": "下降了约8.3个百分点"
+          }
+        },
+        {
+          "question_id": "TARG-20261210-10",
+          "order": 10,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "data_analysis",
+          "module_name": "资料分析",
+          "question_type": "综合分析",
+          "target_seconds": 65,
+          "material_id": "TARG-MAT-01",
+          "material": "【原创模拟统计材料】2026年全年，某省高新技术产业实现增加值6300亿元，同比增长16.7%；全省规模以上工业增加值同比增长8.2%。其中，高新技术产业中的新能源装备制造业实现增加值1890亿元，同比增长25.0%，占全省高新技术产业增加值的比重为30.0%。此外，全年该省技术合同成交额达2200亿元，同比增长10.0%。",
+          "stem": "根据上述材料，下列说法正确的是：",
+          "options": {
+            "A": "2026年全年，该省技术合同成交额同比增量超过220亿元",
+            "B": "2025年全年，该省高新技术产业实现增加值约为5400亿元",
+            "C": "2026年全年，该省高新技术产业增加值占规模以上工业增加值的比重低于上年",
+            "D": "2025年全年，该省新能源装备制造业实现增加值不足1500亿元"
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "MOCK-XC-DIAG-2027-V1",
+      "title": "2027年江西省考行测初次水平诊断测试（原创模拟卷 V1）",
+      "bank_type": "mock",
+      "is_original_mock": true,
+      "source_note": "原创水平诊断模拟题（严格区别于历年真题）；其中政治理论与江西省情题事实依据均核验自2026年新华社及国家发改委/江西省政府公开文件。",
+      "recommended_time_minutes": 18,
+      "total_questions": 15,
+      "coverage_note": "覆盖2027大纲参考全部六大模块（政治理论、常识判断、言语理解与表达、判断推理、数量关系、资料分析）；纯文字交互环境暂不含图形推理，图推将另行以图片/SVG专项测查。",
+      "questions": [
+        {
+          "question_id": "DIAG-2027-01",
+          "order": 1,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "political_theory",
+          "module_name": "政治理论",
+          "question_type": "重要会议与文件",
+          "target_seconds": 40,
+          "material_id": "",
+          "material": "",
+          "stem": "2026年是“十五五”开局之年。根据十四届全国人大四次会议批准的“十五五”规划纲要，摆在各项战略任务第一位的是：",
+          "options": {
+            "A": "扩大高水平对外开放，开创合作共赢新局面",
+            "B": "建设现代化产业体系，巩固壮大实体经济根基",
+            "C": "推进乡村全面振兴，加快建设农业强国",
+            "D": "激发全民族文化创新创造活力，繁荣发展社会主义文化"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-02",
+          "order": 2,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "political_theory",
+          "module_name": "政治理论",
+          "question_type": "马克思主义基本原理",
+          "target_seconds": 45,
+          "material_id": "",
+          "material": "",
+          "stem": "在谈及新旧动能平稳接续转换时，中央强调“不能一哄而上、跟风冒进，更不能喜新厌旧、把传统产业优势丢掉”。这一重要论述主要体现的唯物辩证法原理是：",
+          "options": {
+            "A": "新事物必然战胜旧事物，发展就是要彻底抛弃一切传统因素",
+            "B": "辩证否定是“扬弃”，要在继承传统优势的基础上推动创新升级",
+            "C": "矛盾的主要方面决定事物性质，经济发展只需聚焦新兴产业",
+            "D": "量变必然引起质变，传统产业只要扩大规模就能自然实现升级"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-03",
+          "order": 3,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "common_sense",
+          "module_name": "常识判断",
+          "question_type": "江西省情",
+          "target_seconds": 35,
+          "material_id": "",
+          "material": "",
+          "stem": "江西省持续深化实施制造业重点产业链现代化建设“1269”行动计划。下列关于“1269”核心目标的表述，正确的是：",
+          "options": {
+            "A": "打造12个国家级高新区、6条重点产业链，工业投资年均增长9%左右",
+            "B": "推动12条制造业重点产业链现代化水平全面提升，打造6个先进制造业集群，全省规模以上工业营业收入年均增长9%左右",
+            "C": "培育12家千亿级领军企业、6个省级特色产业园，数字经济核心产业年均增长9%左右",
+            "D": "建设12个现代物流枢纽、6个内陆开放口岸，进出口总额年均增长9%左右"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-04",
+          "order": 4,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "common_sense",
+          "module_name": "常识判断",
+          "question_type": "法律常识",
+          "target_seconds": 35,
+          "material_id": "",
+          "material": "",
+          "stem": "根据《中华人民共和国行政处罚法》，下列哪项行政处罚只能由法律设定？",
+          "options": {
+            "A": "暂扣许可证件",
+            "B": "限制人身自由",
+            "C": "吊销营业执照",
+            "D": "责令停产停业"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-05",
+          "order": 5,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "verbal",
+          "module_name": "言语理解与表达",
+          "question_type": "逻辑填空",
+          "target_seconds": 45,
+          "material_id": "",
+          "material": "",
+          "stem": "基层治理千头万绪，一些反复出现的顽瘴痼疾，往往源于部门间的信息壁垒与权责交叉。若只是“头痛医头、脚痛医脚”，不仅难以________，反而容易在层层加码中消耗基层精力。唯有打破条块分割，推动数据共享与流程再造，才能实现从“被动应付”向“主动治理”的________。\n填入画横线部分最恰当的一项是：",
+          "options": {
+            "A": "标本兼治  跨越",
+            "B": "一蹴而就  循环",
+            "C": "事半功倍  回归",
+            "D": "按部就班  停留"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-06",
+          "order": 6,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "verbal",
+          "module_name": "言语理解与表达",
+          "question_type": "中心理解",
+          "target_seconds": 55,
+          "material_id": "",
+          "material": "",
+          "stem": "近年来，不少地方热衷于打造“网红打卡点”，通过高额补贴和密集营销在短期内吸引大量客流。然而，由于缺乏深厚的在地文化支撑与差异化的服务体验，很多项目往往“开业即巅峰”，热度消退后便门可罗雀，甚至留下沉重的债务包袱。反观一些深耕本土非遗、传统村落与生态康养的文旅项目，虽起步平缓，却凭借持续的内容迭代与口碑积累，实现了长红发展。这启示各地文旅产业，________________。\n最适合填入画横线处总结文段主旨的一项是：",
+          "options": {
+            "A": "应加大财政补贴力度以延长网红景点的生命周期",
+            "B": "须摒弃短期流量思维，以文化内核与服务品质筑牢长效竞争力",
+            "C": "传统非遗项目比现代营销手段更具经济效益",
+            "D": "发展生态康养是破解地方债务包袱的唯一出路"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-07",
+          "order": 7,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "verbal",
+          "module_name": "言语理解与表达",
+          "question_type": "语句排序",
+          "target_seconds": 60,
+          "material_id": "",
+          "material": "",
+          "stem": "将以下6个句子重新排列，语序正确的是：\n① 这种“重建设、轻运营”的惯性，导致不少数字化平台建成后使用率偏低。\n② 数字化转型并非简单地采购硬件设备、搭建信息系统。\n③ 只有把业务流程优化与一线人员的使用习惯深度融合，数字工具才能真正减负增效。\n④ 相反，它是一项涉及组织架构、业务流程与人员能力的系统工程。\n⑤ 在实际推进中，部分单位却将“上线系统”等同于“完成转型”，忽视了后续的迭代与运维。\n⑥ 因此，评价一项数字化项目的成败，关键不在于投入了多少资金，而在于解决了多少实际痛点。",
+          "options": {
+            "A": "②④⑤①③⑥",
+            "B": "⑤①②④③⑥",
+            "C": "②⑤①④③⑥",
+            "D": "⑤②④①⑥③"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-08",
+          "order": 8,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "reasoning",
+          "module_name": "判断推理",
+          "question_type": "定义判断",
+          "target_seconds": 55,
+          "material_id": "",
+          "material": "",
+          "stem": "“数字鸿沟”中的“二级鸿沟”（使用鸿沟），是指在已经具备基本网络接入条件和智能终端的前提下，不同群体因信息检索能力、数字素养、使用习惯及应用场景差异，在利用数字技术获取发展机会与红利方面所产生的分化。\n根据上述定义，下列属于“二级鸿沟”的是：",
+          "options": {
+            "A": "某偏远山村因通信基站尚未覆盖，村民无法使用手机上网查询农技信息",
+            "B": "某企业因资金短缺无力购置自动化生产设备，导致产能落后于同行",
+            "C": "同一社区的两位退休老人均拥有智能手机并接入宽带，但甲能熟练使用政务小程序在线办理医保结算，乙只会刷短视频，办事仍需反复跑窗口",
+            "D": "某在线教育平台因服务器故障宕机三小时，导致全部学员无法正常听课"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-09",
+          "order": 9,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "reasoning",
+          "module_name": "判断推理",
+          "question_type": "类比推理",
+          "target_seconds": 35,
+          "material_id": "",
+          "material": "",
+          "stem": "笔墨 : 宣纸 : 书法",
+          "options": {
+            "A": "颜料 : 画布 : 油画",
+            "B": "乐谱 : 钢琴 : 音乐",
+            "C": "剧本 : 舞台 : 演员",
+            "D": "胶片 : 相机 : 导演"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-10",
+          "order": 10,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "reasoning",
+          "module_name": "判断推理",
+          "question_type": "逻辑判断",
+          "target_seconds": 60,
+          "material_id": "",
+          "material": "",
+          "stem": "某市交管部门统计发现，在过去一年推行“早高峰主干道潮汐车道”的6条道路上，机动车平均通行速度比上年同期提高了18%，且早高峰拥堵时长缩短了22%。据此，有研究人员得出结论：潮汐车道是导致这6条道路通行效率显著提升的主要原因。\n以下哪项如果为真，最能削弱上述研究人员的结论？",
+          "options": {
+            "A": "潮汐车道在晚高峰期间并未开启，晚高峰通行速度无明显变化",
+            "B": "部分驾驶员反映，初期对潮汐车道可变信号灯不够适应，偶有变道迟缓现象",
+            "C": "同期该市开通了与这6条主干道平行的两条地铁新线，分流了沿线近三成早高峰私家车客流",
+            "D": "周边城市在推行潮汐车道后，同样观测到了通行速度提升的现象"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-11",
+          "order": 11,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "quantitative",
+          "module_name": "数量关系",
+          "question_type": "工程问题",
+          "target_seconds": 65,
+          "material_id": "",
+          "material": "",
+          "stem": "一项政务数据整理工作，甲科室单独完成需要12天，乙科室单独完成需要15天。现由两科室合作4天后，甲科室因抽调执行专项任务退出，剩余工作由乙科室单独完成。问乙科室还需要多少天才能完成全部工作？",
+          "options": {
+            "A": "5天",
+            "B": "6天",
+            "C": "7天",
+            "D": "8天"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-12",
+          "order": 12,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "quantitative",
+          "module_name": "数量关系",
+          "question_type": "经济利润",
+          "target_seconds": 75,
+          "material_id": "",
+          "material": "",
+          "stem": "某县助农电商平台采购一批脐橙，按40%的期望利润率定价销售。售出全部脐橙的60%后，为加快周转，对剩余脐橙打八折促销，最终全部售完。则该批脐橙的实际利润率为：",
+          "options": {
+            "A": "26.4%",
+            "B": "28.8%",
+            "C": "30.0%",
+            "D": "31.2%"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-13",
+          "order": 13,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "data_analysis",
+          "module_name": "资料分析",
+          "question_type": "增长量",
+          "target_seconds": 55,
+          "material_id": "DIAG-MAT-01",
+          "material": "【原创模拟统计材料】2026年前三季度，某省规模以上工业增加值同比增长7.5%，其中高技术制造业增加值同比增长14.0%，占规模以上工业增加值的比重为22.4%。同期，该省软件和信息技术服务业实现营业收入1260亿元，同比增长12.5%；实现利润总额168亿元，同比增长16.0%。其中，第三季度该省软件和信息技术服务业实现营业收入450亿元，环比第二季度增长12.5%。",
+          "stem": "2026年前三季度，该省软件和信息技术服务业营业收入同比约增加多少亿元？",
+          "options": {
+            "A": "126亿元",
+            "B": "140亿元",
+            "C": "157.5亿元",
+            "D": "168亿元"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-14",
+          "order": 14,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "data_analysis",
+          "module_name": "资料分析",
+          "question_type": "比重问题",
+          "target_seconds": 65,
+          "material_id": "DIAG-MAT-01",
+          "material": "【原创模拟统计材料】2026年前三季度，某省规模以上工业增加值同比增长7.5%，其中高技术制造业增加值同比增长14.0%，占规模以上工业增加值的比重为22.4%。同期，该省软件和信息技术服务业实现营业收入1260亿元，同比增长12.5%；实现利润总额168亿元，同比增长16.0%。其中，第三季度该省软件和信息技术服务业实现营业收入450亿元，环比第二季度增长12.5%。",
+          "stem": "2026年前三季度，该省高技术制造业增加值占规模以上工业增加值的比重与上年同期相比：",
+          "options": {
+            "A": "上升了约1.3个百分点",
+            "B": "下降了约1.3个百分点",
+            "C": "上升了约6.5个百分点",
+            "D": "下降了约6.5个百分点"
+          }
+        },
+        {
+          "question_id": "DIAG-2027-15",
+          "order": 15,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "data_analysis",
+          "module_name": "资料分析",
+          "question_type": "综合分析",
+          "target_seconds": 85,
+          "material_id": "DIAG-MAT-01",
+          "material": "【原创模拟统计材料】2026年前三季度，某省规模以上工业增加值同比增长7.5%，其中高技术制造业增加值同比增长14.0%，占规模以上工业增加值的比重为22.4%。同期，该省软件和信息技术服务业实现营业收入1260亿元，同比增长12.5%；实现利润总额168亿元，同比增长16.0%。其中，第三季度该省软件和信息技术服务业实现营业收入450亿元，环比第二季度增长12.5%。",
+          "stem": "根据上述材料，下列说法正确的是：",
+          "options": {
+            "A": "2025年前三季度，该省软件和信息技术服务业营业收入超过1150亿元",
+            "B": "2026年第二季度，该省软件和信息技术服务业实现营业收入为400亿元",
+            "C": "2026年前三季度，该省软件和信息技术服务业营业收入利润率低于上年同期",
+            "D": "2026年第一季度，该省软件和信息技术服务业实现营业收入为420亿元"
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "MOCK-XC-CA-20261216",
+      "title": "每日时政配套自测卷（2026-12-16：中央经济工作会议·求是文章·安全新规·G20·江西数字政府）",
+      "bank_type": "mock",
+      "is_original_mock": true,
+      "source_note": "原创每日时政配套模拟题（严格区别于历年真题）；全部命题事实核验自2026年12月10日—16日新华社、求是网、人民日报及人民网江西频道权威报道。",
+      "recommended_time_minutes": 5,
+      "total_questions": 6,
+      "coverage_note": "政治理论4题 + 常识判断（法律/外交/江西省情）2题，对应2026-12-16当日时政速递全部5条核心要闻。",
+      "questions": [
+        {
+          "question_id": "CAQ-20261216-01",
+          "order": 1,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "political_theory",
+          "module_name": "政治理论",
+          "question_type": "重要会议与文件",
+          "target_seconds": 35,
+          "material_id": "",
+          "material": "",
+          "stem": "2026年12月9日至10日举行的中央经济工作会议对2027年经济工作作出系统部署。关于此次会议明确的宏观政策取向和突出战略，下列选项完全正确的是：",
+          "options": {
+            "A": "财政政策“稳健中性”、货币政策“精准紧缩”；把扩大投资和外贸出口摆在突出位置",
+            "B": "财政政策“更加积极有效”、货币政策“适度宽松”；把实施扩大内需战略和就业优先战略摆在突出位置",
+            "C": "财政政策“适度宽松”、货币政策“更加积极有效”；把实施区域协调战略和绿色转型战略摆在突出位置",
+            "D": "财政政策“积极稳健”、货币政策“稳健偏松”；把实施创新驱动战略和金融强国战略摆在突出位置"
+          }
+        },
+        {
+          "question_id": "CAQ-20261216-02",
+          "order": 2,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "political_theory",
+          "module_name": "政治理论",
+          "question_type": "党的创新理论",
+          "target_seconds": 40,
+          "material_id": "",
+          "material": "",
+          "stem": "2026年12月16日出版的第24期《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》。根据文章精神，下列说法不正确的是：",
+          "options": {
+            "A": "建设现代化产业体系要符合完整性、先进性、安全性三个基本要求",
+            "B": "现代化产业体系的骨干是先进制造业，要坚持智能化、绿色化、融合化方向",
+            "C": "围绕发展新质生产力布局产业链，应推动短板产业补链、优势产业延链、传统产业升链、新兴产业建链",
+            "D": "为加快培育未来产业，应将传统产业界定为“低端产业”并尽早全面退出"
+          }
+        },
+        {
+          "question_id": "CAQ-20261216-03",
+          "order": 3,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "political_theory",
+          "module_name": "政治理论",
+          "question_type": "重要会议与文件",
+          "target_seconds": 40,
+          "material_id": "",
+          "material": "",
+          "stem": "关于2026年中央经济工作会议部署的2027年重点改革与民生举措，下列匹配有误的一项是：",
+          "options": {
+            "A": "全国统一大市场建设——出台实施“一个条例、三张清单”",
+            "B": "财税体制改革——深化零基预算改革，坚持党政机关过紧日子",
+            "C": "收入分配与民生保障——提高劳动报酬和居民收入“两个比重”",
+            "D": "人工智能发展——放开全部监管限制，优先追求算力规模扩张"
+          }
+        },
+        {
+          "question_id": "CAQ-20261216-04",
+          "order": 4,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "common_sense",
+          "module_name": "常识判断",
+          "question_type": "法律常识",
+          "target_seconds": 35,
+          "material_id": "",
+          "material": "",
+          "stem": "国务院总理李强日前签署国务院令，公布《生产安全事故隐患排查治理条例》，自2027年1月1日起施行。根据《条例》精神及我国立法法相关常识，下列说法正确的是：",
+          "options": {
+            "A": "该《条例》属于部门规章，仅对安全生产监管部门具有约束力",
+            "B": "该《条例》旨在推动安全生产治理模式向“事后追责”转型",
+            "C": "生产经营单位应建立事故隐患内部报告奖励机制，监管部门应健全重大事故隐患治理挂牌督办制度并加强行刑衔接",
+            "D": "安全生产事故隐患排查治理实行单一部门全包负责，行业主管部门不承担安全管理职责"
+          }
+        },
+        {
+          "question_id": "CAQ-20261216-05",
+          "order": 5,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "political_theory",
+          "module_name": "政治理论",
+          "question_type": "时政政治",
+          "target_seconds": 35,
+          "material_id": "",
+          "material": "",
+          "stem": "当地时间2026年12月15日，国家主席习近平在迈阿密出席二十国集团（G20）领导人第二十一次峰会，围绕“创新”议题发表题为《让创新造福全人类》的重要讲话。下列关于本次讲话及相关背景的表述，错误的是：",
+          "options": {
+            "A": "中国主张人工智能与超级智能应秉持“以人为本、向上向善”理念，不能成为“富国和富人的游戏”",
+            "B": "中国已向全球开放共享“中国天眼”、“奋斗者”号深潜器等重大科研基础设施，并启动“新兴技术科创交流计划”",
+            "C": "中国发起成立世界人工智能合作组织，并将建设“新兴技术治理联合研究中心”",
+            "D": "本次峰会决定由巴西担任下一届二十国集团主席国"
+          }
+        },
+        {
+          "question_id": "CAQ-20261216-06",
+          "order": 6,
+          "bank_type": "mock",
+          "is_original_mock": true,
+          "module": "common_sense",
+          "module_name": "常识判断",
+          "question_type": "江西省情",
+          "target_seconds": 35,
+          "material_id": "",
+          "material": "",
+          "stem": "2026年12月14日，江西省政府召开第144次常务会议，研究推动要素市场化改革并审议原则通过《江西省数字政府建设管理办法》。关于会议部署，下列说法正确的是：",
+          "options": {
+            "A": "要素市场化改革应只聚焦土地、劳动力、资本等传统要素，暂缓数据与环境权益要素培育",
+            "B": "数字政府建设突出“管用、集约、高效、安全”原则，旨在打造泛在可及、智慧便捷、公平普惠的数字化服务体系",
+            "C": "鼓励各设区市与省直部门各自独立重复建设信息系统，以扩大数字基础设施投资规模",
+            "D": "要素市场化改革必须照搬外省现成模板，禁止结合江西省情分类施策"
+          }
+        }
+      ]
+    }
+  ],
+  "current_affairs": [
+    {
+      "record_id": "CA-NAT-20261209-01",
+      "scope": "national",
+      "title": "中共中央政治局会议总结“十五五”开局之年中国经济向新向优向好",
+      "event_date": "2026-12-07",
+      "publish_date": "2026-12-09",
+      "source_name": "新华社（新华网）",
+      "source_url": "https://www.news.cn/politics/leaders/20261209/e2d9486dec66481fb65dcea02bc0a02b/c.html",
+      "tags": [
+        "十五五开局",
+        "政治局会议",
+        "现代化产业体系",
+        "六张网",
+        "生态环境法典",
+        "正确政绩观"
+      ],
+      "markdown": "# 中共中央政治局会议总结“十五五”开局之年中国经济向新向优向好\n\n- **编号**：`CA-NAT-20261209-01`\n- **范围**：全国重点时政（`national`）\n- **新闻发生时间**：2026-12-07（中共中央政治局会议）\n- **政策/报道发布时间**：2026-12-09\n- **权威来源**：新华社（新华网）\n- **原始链接**：https://www.news.cn/politics/leaders/20261209/e2d9486dec66481fb65dcea02bc0a02b/c.html\n\n## 核心内容\n\n1. **“十四五”收官与“十五五”开局**：刚刚收官的“十四五”我国经济总量跨越 140 万亿元新关口；2026 年作为“十五五”开局之年，前三季度 GDP 同比增长 4.6%，内需对经济增长贡献率达 74.8%，新动能贡献率超过四成，实现“十五五”良好开局。\n2. **战略首位与实体经济**：“十五五”规划纲要将“建设现代化产业体系，巩固壮大实体经济根基”摆在战略任务第一位；共部署 109 项重大工程项目。\n3. **新旧动能转换方法论**：强调“不能一哄而上、跟风冒进，更不能喜新厌旧、把传统产业优势丢掉”，推动先进制造业向智能化、绿色化、融合化方向发展。\n4. **“六张网”战略底座**：规划建设水网、新型电网、算力网、新一代通信网、城市地下管网、物流网。\n5. **制度与科技绿色新名片**：生态环境法典施行；光伏发电装机历史性超越煤电；全国自贸试验区增至 23 个，海南自贸港封关运作平稳推进，对 53 个非洲建交国全面实施零关税；“九章四号”量子计算原型机问世、地月双向高速激光通信实现新突破。\n6. **正确政绩观学习教育**：坚持从实际出发、按规律办事，自觉为人民出政绩、以实干出政绩。\n\n## 考试考点拆解\n\n- **行测·政治理论**：\n  - “十五五”规划纲要战略任务首位（建设现代化产业体系，巩固壮大实体经济根基）；\n  - 新旧动能转换中的辩证否定观（继承传统优势 + 培育新质生产力）；\n  - 正确政绩观与“投资于物和投资于人紧密结合”。\n- **行测·常识判断**：\n  - 2026年生态环境法典施行、全国自贸试验区数量（23个）、“六张网”构成、“九章四号”量子计算原型机、夏粮首破 3000 亿斤。\n- **申论立意与素材**：\n  - 高质量发展/实体经济立意、营商环境与整治“内卷式”竞争、统筹“投资于物”与“投资于人”（老旧小区改造、15分钟医疗服务圈、育儿补贴、老年助餐）等民生治理素材。\n"
+    },
+    {
+      "record_id": "CA-NAT-20260319-01",
+      "scope": "national",
+      "title": "从党的二十届四中全会到2026年全国两会：“十五五”规划纲要批准实施",
+      "event_date": "2026-03-12",
+      "publish_date": "2026-03-19",
+      "source_name": "新华社（新华网）",
+      "source_url": "https://www.news.cn/politics/20260319/7e4bbee0b973417981211272432c4189/c.html",
+      "tags": [
+        "党的二十届四中全会",
+        "2026全国两会",
+        "十五五规划纲要",
+        "全过程人民民主",
+        "高质量发展"
+      ],
+      "markdown": "# 从党的二十届四中全会到2026年全国两会：“十五五”规划纲要批准实施\n\n- **编号**：`CA-NAT-20260319-01`\n- **范围**：全国重点时政（`national`）\n- **新闻发生时间**：2025-10（党的二十届四中全会）至 2026-03-12（十四届全国人大四次会议闭幕）\n- **政策/报道发布时间**：2026-03-19\n- **权威来源**：新华社（新华网）\n- **原始链接**：https://www.news.cn/politics/20260319/7e4bbee0b973417981211272432c4189/c.html\n\n## 核心内容\n\n1. **决策法定转化链条**：2025 年 10 月党的二十届四中全会审议通过《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》；国务院据此编制规划纲要草案；2026 年 3 月 12 日十四届全国人大四次会议审查批准“十五五”规划纲要，党的主张通过法定程序转化为国家意志和人民共同行动。\n2. **经济工作基调**：2025 年 12 月中央经济工作会议以“稳中求进、提质增效”定调 2026 开局之年经济政策取向，总结“五个必须”规律性认识，以“八个坚持”部署重点任务。\n3. **规划目标架构**：“十五五”规划纲要将“高质量发展取得显著成效”置于七大主要目标之首，设置 5 方面 20 项主要指标、16 个方面重大战略任务、109 项重大工程。\n4. **全过程人民民主**：坚持“把顶层设计和问计于民统一起来”，开门编规划、广泛开展网络问计求策，充分听取灵活就业人员、青年、农民工、残疾人等群体建议。\n\n## 考试考点拆解\n\n- **行测·政治理论**：\n  - 制定和实施五年规划是中国特色社会主义制度的重要政治优势；\n  - 党中央提建议 → 国务院编纲要 → 全国人大批准的制度流程（党的领导、人民当家作主、依法治国有机统一）；\n  - “把顶层设计和问计于民统一起来”与全过程人民民主。\n- **申论立意与素材**：\n  - 基层治理与公共决策类大作文极佳论据（科学规划 + 问计于民 + 强执行力，力戒规划过多过滥与形式主义）。\n"
+    },
+    {
+      "record_id": "CA-JX-20260128-01",
+      "scope": "jiangxi",
+      "title": "2026年江西省政府工作报告：以八项重点工作夯实“十五五”开局之基（含“1269”行动计划）",
+      "event_date": "2026-01-27",
+      "publish_date": "2026-01-28",
+      "source_name": "新华网江西频道 / 国家发改委",
+      "source_url": "http://jx.xinhuanet.com/20260128/d21bb09e4c1148dfa6852be973df20d3/c.html",
+      "tags": [
+        "江西省政府工作报告",
+        "1269行动计划",
+        "科技兴赣六大行动",
+        "国家生态文明建设高地",
+        "平安江西"
+      ],
+      "markdown": "# 2026年江西省政府工作报告：以八项重点工作夯实“十五五”开局之基\n\n- **编号**：`CA-JX-20260128-01`\n- **范围**：江西重点时政（`jiangxi`）\n- **新闻发生时间**：2026-01-27（江西省十四届人大四次会议开幕）\n- **政策/报道发布时间**：2026-01-28\n- **权威来源**：新华网江西频道（辅证：国家发改委关于“1269”行动计划发布稿）\n- **原始链接**：\n  - http://jx.xinhuanet.com/20260128/d21bb09e4c1148dfa6852be973df20d3/c.html\n  - https://www.ndrc.gov.cn/xwdt/gdzt/cjgyjjpwzz/dfjyhzf/202309/t20230907_1360453.html\n\n## 核心内容\n\n1. **2026年江西主要预期目标**：地区生产总值增长 5%—5.5%，规上工业增加值增长 7.3% 以上，固定资产投资增长 3.5% 左右，社会消费品零售总额增长 4.5% 以上，城镇/农村居民人均可支配收入分别增长 4.5%、5.5% 左右，城镇调查失业率控制在 5.5% 左右。\n2. **2026年八项重点工作**：\n   - ① 挖掘释放内需潜力（坚持惠民生和促消费、投资于物和投资于人紧密结合）；\n   - ② 加快构建体现江西特色和优势的现代化产业体系，**深化实施“1269”行动计划**（智能化、绿色化、融合化推进新型工业化）；\n   - ③ 因地制宜发展新质生产力，纵深推进**科技兴赣六大行动**，推动科技创新与产业创新深度融合；\n   - ④ 加快**内陆地区改革开放高地**建设，深度融入国内国际双循环；\n   - ⑤ 促进区域城乡协调联动发展；\n   - ⑥ 扎实推进共同富裕，办好以 10 件民生实事为引领的民生工程；\n   - ⑦ **打造国家生态文明建设高地**，协同推进降碳、减污、扩绿、增长，建设美丽江西；\n   - ⑧ 建设更高水平**平安江西**，贯彻落实总体国家安全观。\n3. **高频核心概念拆解（“1269”行动计划）**：\n   - **12**：电子信息、有色金属、装备制造、新能源、石化化工、建材、钢铁、航空、食品、纺织服装、医药、现代家具 **12 条制造业重点产业链**；\n   - **6**：电子信息、铜基新材料、锂电和光伏新能源、钨和稀土金属新材料、航空、炼化一体化和化工新材料 **6 个先进制造业集群**；\n   - **9**：全省规模以上工业营业收入**年均增长 9% 左右**。\n\n## 考试考点拆解\n\n- **行测·常识判断/政治理论**：江西“1269”行动计划数字含义、三大高地定位（打造全国构建新发展格局的重要战略支点、内陆地区改革开放高地、国家生态文明建设高地等）、科技兴赣六大行动。\n- **申论（省市卷/县乡卷/行政执法卷通用素材）**：\n  - 产业升级写“1269”行动计划与“链长+链主”机制；\n  - 绿色发展写“国家生态文明建设高地”与“降碳、减污、扩绿、增长”；\n  - 民生治理写“尽力而为、量力而行”与“10件民生实事”。\n"
+    },
+    {
+      "record_id": "CA-NAT-20261210-01",
+      "scope": "national",
+      "title": "2026年中央经济工作会议在北京举行，部署2027年经济工作",
+      "event_date": "2026-12-09至2026-12-10",
+      "publish_date": "2026-12-10",
+      "source_name": "新华社（新华网）",
+      "source_url": "https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html",
+      "tags": [
+        "中央经济工作会议",
+        "2027经济工作",
+        "扩大内需",
+        "就业优先",
+        "财政货币政策",
+        "零基预算",
+        "全国统一大市场"
+      ],
+      "markdown": "# 2026年中央经济工作会议在北京举行，部署2027年经济工作\n\n- **编号**：`CA-NAT-20261210-01`\n- **范围**：全国重点时政（`national`）\n- **新闻发生时间**：2026-12-09至2026-12-10\n- **政策/报道发布时间**：2026-12-10\n- **权威来源**：新华社（新华网）\n- **原始链接**：https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html\n\n## 核心内容\n\n1. 总体部署：把实施扩大内需战略和就业优先战略摆在突出位置，加力稳就业、稳企业、稳市场、稳预期，以实际行动迎接党的二十一大胜利召开。\n2. 宏观政策定调：实施更加积极有效的财政政策（兜牢基层“三保”底线、坚持党政机关过紧日子、深化零基预算改革）；实施适度宽松的货币政策（综合运用降准降息等工具，加大对科技创新、“六张网”建设、民营中小微企业、服务消费支持）。\n3. 重大任务：培育激发内需潜力（推进“十五五”109项重大工程和“六张网”建设）；深入整治“内卷式”竞争，出台全国统一大市场建设“一个条例、三张清单”；统筹发展和安全（有序化解地方债务与中小金融机构风险，建立人工智能治理与风险防范体系）；加强民生保障，提高劳动报酬和居民收入“两个比重”。\n\n## 考试考点拆解\n\n- 行测·政治理论：2027年财政政策（更加积极有效）与货币政策（适度宽松）定调；两大突出战略（扩大内需+就业优先）；全国统一大市场“一个条例、三张清单”；零基预算改革；“两个比重”。\n- 申论立意与素材：就业友好型发展方式、科技向善与AI就业影响应对、整治“内卷式”竞争与优胜劣汰、投资于物与投资于人紧密结合、尽力而为与量力而行。\n"
+    },
+    {
+      "record_id": "CA-NAT-20261216-01",
+      "scope": "national",
+      "title": "《求是》第24期发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
+      "event_date": "2026-12-16",
+      "publish_date": "2026-12-16",
+      "source_name": "求是网 / 新华网",
+      "source_url": "https://www.qstheory.cn/20261215/65fdd3892d284b498587a91a09dcf59b/c.html",
+      "tags": [
+        "求是文章",
+        "现代化产业体系",
+        "先进制造业",
+        "新质生产力",
+        "补链延链升链建链"
+      ],
+      "markdown": "# 《求是》第24期发表习近平总书记重要文章《扎扎实实建设现代化产业体系》\n\n- **编号**：`CA-NAT-20261216-01`\n- **范围**：全国重点时政（`national`）\n- **新闻发生时间**：2026-12-16\n- **政策/报道发布时间**：2026-12-16\n- **权威来源**：求是网 / 新华网\n- **原始链接**：https://www.qstheory.cn/20261215/65fdd3892d284b498587a91a09dcf59b/c.html\n\n## 核心内容\n\n1. 战略地位：《建议》将建设现代化产业体系摆在“十五五”时期各项战略任务第一条，骨干是先进制造业，方向是智能化、绿色化、融合化。\n2. 三个基本要求：完整性（完备配套优势）、先进性（集聚创新要素拓展新赛道）、安全性（重要产业链自主可控）。\n3. 产业链布局“四链”：短板产业补链、优势产业延链、传统产业升链、新兴产业建链。\n4. 避免五大误区：坚持以实体经济为重（防脱实向虚）、坚持稳中求进（不能贪大求洋）、坚持三次产业融合（防割裂对立）、推动传统产业转型升级（不能当成“低端产业”简单退出）、坚持开放合作（不能闭门造车）。\n\n## 考试考点拆解\n\n- 行测·政治理论：现代化产业体系“三方向（智能化、绿色化、融合化）”、“三要求（完整性、先进性、安全性）”、骨干（先进制造业）、四链对应关系（补/延/升/建）、不能把传统产业当低端产业简单退出。\n- 申论素材：结合江西“1269”行动计划论述实体经济与传统产业转型升级。\n"
+    },
+    {
+      "record_id": "CA-NAT-20261216-02",
+      "scope": "national",
+      "title": "国务院公布《生产安全事故隐患排查治理条例》（2027年1月1日起施行）",
+      "event_date": "2026-12-15",
+      "publish_date": "2026-12-16",
+      "source_name": "人民日报 / 人民网",
+      "source_url": "http://politics.people.com.cn/n1/2026/1216/c1024-40852071.html",
+      "tags": [
+        "国务院令",
+        "安全生产",
+        "事前预防",
+        "行政法规",
+        "挂牌督办",
+        "行刑衔接"
+      ],
+      "markdown": "# 国务院公布《生产安全事故隐患排查治理条例》（2027年1月1日起施行）\n\n- **编号**：`CA-NAT-20261216-02`\n- **范围**：全国重点时政（`national`）\n- **新闻发生时间**：2026-12-15\n- **政策/报道发布时间**：2026-12-16\n- **权威来源**：人民日报 / 人民网\n- **原始链接**：http://politics.people.com.cn/n1/2026/1216/c1024-40852071.html\n\n## 核心内容\n\n1. 立法定位：李强签署国务院令公布《生产安全事故隐患排查治理条例》，共6章60条，自2027年1月1日起施行，推动安全生产治理模式向“事前预防”转型。\n2. 总体原则：坚持人民至上、生命至上，实行“三管三必须”（管行业必须管安全、管业务必须管安全、管生产经营必须管安全）。\n3. 主体责任与监督机制：压实生产经营单位闭环管理责任，严格规范外包安全管理，建立事故隐患内部报告奖励机制；监管部门实行联合检查，健全重大事故隐患治理挂牌督办制度，明确责任倒查情形并加强行刑衔接。\n\n## 考试考点拆解\n\n- 行测·常识判断/行政执法：法律渊源属国务院制定的“行政法规”；施行时间2027年1月1日；治理转型方向为“事前预防”；“三管三必须”与内部报告奖励机制、挂牌督办、行刑衔接。\n- 申论（尤其行政执法卷/县乡卷）：基层安全监管与基层治理“关口前移、事前预防”绝佳法治素材。\n"
+    },
+    {
+      "record_id": "CA-NAT-20261216-03",
+      "scope": "national",
+      "title": "习近平在G20迈阿密峰会发表《让创新造福全人类》讲话",
+      "event_date": "2026-12-15",
+      "publish_date": "2026-12-16",
+      "source_name": "新华社（首都之窗转发全文）",
+      "source_url": "https://www.beijing.gov.cn/ywdt/dzyjs/202612/t20261216_4995211.html",
+      "tags": [
+        "G20迈阿密峰会",
+        "人工智能治理",
+        "开放科学",
+        "世界人工智能合作组织",
+        "科技外交"
+      ],
+      "markdown": "# 习近平在G20迈阿密峰会发表《让创新造福全人类》讲话\n\n- **编号**：`CA-NAT-20261216-03`\n- **范围**：全国重点时政（`national`）\n- **新闻发生时间**：2026-12-15\n- **政策/报道发布时间**：2026-12-16\n- **权威来源**：新华社（首都之窗转发全文）\n- **原始链接**：https://www.beijing.gov.cn/ywdt/dzyjs/202612/t20261216_4995211.html\n\n## 核心内容\n\n1. 峰会成果：2026年12月15日习近平出席二十国集团（G20）领导人第二十一次峰会（迈阿密峰会），围绕“能源富足”与“创新”发表讲话；峰会就新兴技术达成《卡罗来纳原则》；下一届G20主席国为英国。\n2. 中国方案：主张人工智能与超级智能秉持“以人为本、向上向善”理念，不能成为“富国和富人的游戏”；中国发起成立世界人工智能合作组织，建设“新兴技术治理联合研究中心”。\n3. 务实举措：牵头建立开放科学国际合作行动计划秘书处，向全球开放“中国天眼”、“奋斗者”号等重大科研设施；启动“新兴技术科创交流计划”，未来3年向发展中国家提供100个科创人才交流项目。\n\n## 考试考点拆解\n\n- 行测·时政常识：G20第21次峰会地点（美国迈阿密）、文件《卡罗来纳原则》、下任主席国（英国）；APEC深圳《关于新兴技术促进就业和繁荣的声明》；人工智能“以人为本、向上向善”与世界人工智能合作组织。\n- 申论素材：科技向善、普惠创新、人类命运共同体与全球治理。\n"
+    },
+    {
+      "record_id": "CA-JX-20261215-01",
+      "scope": "jiangxi",
+      "title": "江西省政府第144次常务会议：部署落实中央经济工作会议精神，通过《江西省数字政府建设管理办法》",
+      "event_date": "2026-12-14",
+      "publish_date": "2026-12-15",
+      "source_name": "人民网江西频道",
+      "source_url": "http://jx.people.com.cn/n2/2026/1215/c186330-41779138.html",
+      "tags": [
+        "江西省政府常务会议",
+        "要素市场化改革",
+        "数字政府",
+        "集约化改革",
+        "江西省情"
+      ],
+      "markdown": "# 江西省政府第144次常务会议：部署落实中央经济工作会议精神，通过《江西省数字政府建设管理办法》\n\n- **编号**：`CA-JX-20261215-01`\n- **范围**：江西重点时政（`jiangxi`）\n- **新闻发生时间**：2026-12-14\n- **政策/报道发布时间**：2026-12-15\n- **权威来源**：人民网江西频道\n- **原始链接**：http://jx.people.com.cn/n2/2026/1215/c186330-41779138.html\n\n## 核心内容\n\n1. 经济部署：12月14日江西省政府召开第144次常务会议，贯彻中央经济工作会议与省委常委会精神，聚焦内需潜力、新旧动能转换、改革开放、城乡融合、共同富裕与安全底线六大重点。\n2. 要素市场化改革：深化土地、劳动力、资本等传统要素改革，积极培育壮大技术、数据、环境权益等新型要素，推动场景培育与大规模应用。\n3. 数字政府新规：审议并原则通过《关于深化数字政府建设集约化改革的若干措施》《江西省数字政府建设管理办法》，突出“管用、集约、高效、安全”原则，打造泛在可及、智慧便捷、公平普惠的数字化服务体系。\n\n## 考试考点拆解\n\n- 行测·江西省情/政治理论：新型生产要素（技术、数据、环境权益）；江西数字政府建设四原则（管用、集约、高效、安全）与服务体系目标（泛在可及、智慧便捷、公平普惠）。\n- 申论（江西省市/县乡/执法卷）：数字赋能基层减负与政府治理现代化、要素市场化赋能江西产业升级的本土最新政策依据。\n"
+    }
+  ],
+  "grading_vault_b64": "eyJDQVEtMjAyNjEyMTYtMDEiOiB7ImFuc3dlciI6ICJCIiwgImtub3dsZWRnZV9wb2ludCI6ICIyMDI25bm05Lit5aSu57uP5rWO5bel5L2c5Lya6K6u5a6P6KeC5pS/562W5a6a6LCD5LiO56qB5Ye65oiY55WlIiwgImV4cGxhbmF0aW9uIjogIjIwMjblubTkuK3lpK7nu4/mtY7lt6XkvZzkvJrorq7mmI7noa7mj5Dlh7rvvJrmiorlrp7mlr3mianlpKflhoXpnIDmiJjnlaXlkozlsLHkuJrkvJjlhYjmiJjnlaXmkYblnKjnqoHlh7rkvY3nva7vvJvlrp7mlr3mm7TliqDnp6/mnoHmnInmlYjnmoTotKLmlL/mlL/nrZbvvJvlrp7mlr3pgILluqblrr3mnb7nmoTotKfluIHmlL/nrZbjgILms6jmhI9D6aG55bCG6LSi5pS/5pS/562W5LiO6LSn5biB5pS/562W55qE5L+u6aWw6K+t6aKg5YCS5LqG77yM6L+Z5piv55yB6ICD5pS/5rK755CG6K665pyA6auY6aKR55qE5byg5Yag5p2O5oi05bmy5omw6aG544CCIiwgImZhc3RfbWV0aG9kIjogIuWPo+ivgOmYsumioOWAku+8muOAkOi0ouaUv+OAkeawuOi/nOWvueKAnOenr+aegeKAne+8iOabtOWKoOenr+aegeacieaViO+8ie+8jOOAkOi0p+W4geOAkeWvueKAnOWuveadvuKAne+8iOmAguW6puWuveadvu+8ie+8mzIwMjfkuKTlpKfnqoHlh7rmiJjnlaUgPSDlhoXpnIAgKyDlsLHkuJrjgIIiLCAibW9kdWxlIjogInBvbGl0aWNhbF90aGVvcnkiLCAibW9kdWxlX25hbWUiOiAi5pS/5rK755CG6K66IiwgInF1ZXN0aW9uX3R5cGUiOiAi6YeN6KaB5Lya6K6u5LiO5paH5Lu2IiwgInRhcmdldF9zZWNvbmRzIjogMzV9LCAiQ0FRLTIwMjYxMjE2LTAyIjogeyJhbnN3ZXIiOiAiRCIsICJrbm93bGVkZ2VfcG9pbnQiOiAi44CK5rGC5piv44CL5paH56ug44CK5omO5omO5a6e5a6e5bu66K6+546w5Luj5YyW5Lqn5Lia5L2T57O744CL4oCc5LiJ6KaB5rGC4oCd5LiO4oCc5Zub6ZO+4oCd5biD5bGAIiwgImV4cGxhbmF0aW9uIjogIuaWh+eroOaYjuehruW8uuiwg+W7uuiuvueOsOS7o+WMluS6p+S4muS9k+ezu+imgemBv+WFjeS6lOWkp+ivr+WMuu+8jOWFtuS4reS4k+mXqOaMh+WHuu+8muKAnOWdmuaMgeaOqOWKqOS8oOe7n+S6p+S4mui9rOWei+WNh+e6p++8jOS4jeiDveaKiuWug+W9k+aIkOKAmOS9juerr+S6p+S4muKAmeeugOWNlemAgOWHuuOAguKAneS8oOe7n+S6p+S4muW6leWtkOmbhOWOmu+8jOacquadpeS6p+S4muOAgeaWsOWFtOS6p+S4muWPkeWxleaJjeS8muacieWQjuWKsuOAgkHjgIFC44CBQ+S4iemhueWdh+S4uuaWh+eroOWOn+ivneimgeeCueOAgiIsICJmYXN0X21ldGhvZCI6ICLmlL/msrvnkIborrrlj43pgInnp5LmnYDms5XvvJrop4HigJzlsIbkvKDnu5/kuqfkuJrlvZPkvY7nq6/kuqfkuJrlhajpnaLpgIDlh7rigJ3nq4vliLvor4bliKvkuLrplJnor6/ooajov7DvvIjkuI7kuaDov5HlubPmgLvkuaborrDlj43lpI3lvLrosIPnmoTovqnor4HlkKblrpov5LiN6IO95Lii5o6J5Lyg57uf5Lqn5Lia5LyY5Yq/55u05o6l55u45oKW77yJ44CCIiwgIm1vZHVsZSI6ICJwb2xpdGljYWxfdGhlb3J5IiwgIm1vZHVsZV9uYW1lIjogIuaUv+ayu+eQhuiuuiIsICJxdWVzdGlvbl90eXBlIjogIuWFmueahOWIm+aWsOeQhuiuuiIsICJ0YXJnZXRfc2Vjb25kcyI6IDQwfSwgIkNBUS0yMDI2MTIxNi0wMyI6IHsiYW5zd2VyIjogIkQiLCAia25vd2xlZGdlX3BvaW50IjogIjIwMjblubTkuK3lpK7nu4/mtY7lt6XkvZzkvJrorq7ph43ngrnmlLnpnankuI7msJHnlJ/kuL7mjqoiLCAiZXhwbGFuYXRpb24iOiAiMjAyNuW5tOS4reWkrue7j+a1juW3peS9nOS8muiuruWcqOe7n+etueWPkeWxleWSjOWuieWFqOOAgeWKoOW8uuawkeeUn+S/nemanOS4reaYjuehruaPkOWHuu+8muKAnOW7uueri+WujOWWhOS6uuW3peaZuuiDveayu+eQhuWSjOmjjumZqemYsuiMg+WkhOe9ruS9k+ezu++8jOehruS/nee9kee7nOWSjOaVsOaNruWuieWFqOKAneKAnOWKoOW8uuWvueS6uuW3peaZuuiDveWwseS4muW9seWTjeeahOebkea1i+ivhOS8sOWSjOacieaViOW6lOWvueKAneKAnOWdmuaMgeaKgOacr+aDoOawkeOAgeenkeaKgOWQkeWWhOKAneOAgkTpobnigJzmlL7lvIDlhajpg6jnm5HnrqHpmZDliLbigJ3mmI7mmL7ov53og4znu5/nrbnlj5HlsZXkuI7lronlhajljp/liJnjgIIiLCAiZmFzdF9tZXRob2QiOiAi54mi6K6wMjAyNuS4reWkrue7j+a1juW3peS9nOS8muiuruWbm+Wkp+mrmOi+qOivhuW6puS4k+acieWQjeivje+8muKRoOWFqOWbvee7n+S4gOWkp+W4guWcuuKAnOS4gOS4quadoeS+i+OAgeS4ieW8oOa4heWNleKAne+8m+KRoembtuWfuumihOeul++8m+KRouKAnOS4pOS4quavlOmHjeKAne+8iOWKs+WKqOaKpemFrCvlsYXmsJHmlLblhaXvvInvvJvikaNBSeayu+eQhuS4jumjjumZqemYsuiMg+S9k+ezu+OAgiIsICJtb2R1bGUiOiAicG9saXRpY2FsX3RoZW9yeSIsICJtb2R1bGVfbmFtZSI6ICLmlL/msrvnkIborroiLCAicXVlc3Rpb25fdHlwZSI6ICLph43opoHkvJrorq7kuI7mlofku7YiLCAidGFyZ2V0X3NlY29uZHMiOiA0MH0sICJDQVEtMjAyNjEyMTYtMDQiOiB7ImFuc3dlciI6ICJDIiwgImtub3dsZWRnZV9wb2ludCI6ICLjgIrnlJ/kuqflronlhajkuovmlYXpmpDmgqPmjpLmn6XmsrvnkIbmnaHkvovjgIvnq4vms5XlsYLnuqfkuI7moLjlv4PliLbluqYiLCAiZXhwbGFuYXRpb24iOiAiQemhuemUmeivr++8jOWbveWKoemZouaAu+eQhuetvue9suWbveWKoemZouS7pOWFrOW4g+eahOaYr+KAnOihjOaUv+azleinhOKAne+8jOaViOWKm+mrmOS6jumDqOmXqOinhOeroO+8m0LpobnplJnor6/vvIzjgIrmnaHkvovjgIvmmI7noa7ml6jlnKjmjqjliqjlronlhajnlJ/kuqfmsrvnkIbmqKHlvI/lkJHigJzkuovliY3pooTpmLLigJ3ovazlnovvvJtE6aG56ZSZ6K+v77yM44CK5p2h5L6L44CL5piO56Gu5a6e6KGM4oCc5LiJ566h5LiJ5b+F6aG74oCd77yI566h6KGM5Lia5b+F6aG7566h5a6J5YWo44CB566h5Lia5Yqh5b+F6aG7566h5a6J5YWo44CB566h55Sf5Lqn57uP6JCl5b+F6aG7566h5a6J5YWo77yJ44CCQ+mhueWHhuehruWvueW6lOOAiuadoeS+i+OAi+WOi+WunuS4u+S9k+i0o+S7u+S4juWKoOW8uuebkeeuoeeahOaguOW/g+WItuW6puOAgiIsICJmYXN0X21ldGhvZCI6ICLmlrDms5XluLjor4bkuInmraXmoLjpqozvvJrikaDlm73liqHpmaLku6Q96KGM5pS/5rOV6KeE77yI5o6SQe+8ie+8m+KRoeS6i+WJjemihOmYsuiAjOmdnuS6i+WQjui/vei0o++8iOaOkkLvvInvvJvikaLigJzkuInnrqHkuInlv4XpobvigJ3vvIjmjpJE77yJ77yM55u05o6l6ZSBQ+OAgiIsICJtb2R1bGUiOiAiY29tbW9uX3NlbnNlIiwgIm1vZHVsZV9uYW1lIjogIuW4uOivhuWIpOaWrSIsICJxdWVzdGlvbl90eXBlIjogIuazleW+i+W4uOivhiIsICJ0YXJnZXRfc2Vjb25kcyI6IDM1fSwgIkNBUS0yMDI2MTIxNi0wNSI6IHsiYW5zd2VyIjogIkQiLCAia25vd2xlZGdlX3BvaW50IjogIjIwMjblubRHMjDov4jpmL/lr4bls7DkvJrkuI7lhajnkIPkurrlt6Xmmbrog73msrvnkIbkuK3lm73kuLvlvKAiLCAiZXhwbGFuYXRpb24iOiAi5ZyoMjAyNuW5tEcyMOi/iOmYv+WvhuWzsOS8muiusuivneacq+Wwvu+8jOS5oOi/keW5s+elnei0uuKAnOiLseWbveKAneaLheS7u+S4i+S4gOWxiuS6jOWNgeWbvembhuWbouS4u+W4reWbve+8iOW3tOilv+aYrzIwMjTlubRHMjDph4znuqbng63lhoXljaLls7DkvJrkuLvluK3lm73vvInjgIJB44CBQuOAgUPkuInpobnlnYfkuLrjgIrorqnliJvmlrDpgKDnpo/lhajkurrnsbvjgIvorrLor53moLjlv4PlhoXlrrnjgIIiLCAiZmFzdF9tZXRob2QiOiAi5pe25pS/5aSW5Lqk5pWw5a2XL+WbveWIq+W/q+etm++8mjIwMjTph4znuqbvvIjlt7Topb/vvInihpIgMjAyNui/iOmYv+Wvhu+8iOe+juWbve+8jOOAiuWNoee9l+adpee6s+WOn+WImeOAi++8ieKGkiDkuIvlsYrkuLvluK3lm73kuLrjgJDoi7Hlm73jgJHjgIIiLCAibW9kdWxlIjogInBvbGl0aWNhbF90aGVvcnkiLCAibW9kdWxlX25hbWUiOiAi5pS/5rK755CG6K66IiwgInF1ZXN0aW9uX3R5cGUiOiAi5pe25pS/5pS/5rK7IiwgInRhcmdldF9zZWNvbmRzIjogMzV9LCAiQ0FRLTIwMjYxMjE2LTA2IjogeyJhbnN3ZXIiOiAiQiIsICJrbm93bGVkZ2VfcG9pbnQiOiAi5rGf6KW/55yB5pS/5bqc56ysMTQ05qyh5bi45Yqh5Lya6K6u4oCU4oCU6KaB57Sg5biC5Zy65YyW5LiO5pWw5a2X5pS/5bqc5bu66K6+5Y6f5YiZIiwgImV4cGxhbmF0aW9uIjogIuaxn+ilv+ecgeaUv+W6nOesrDE0NOasoeW4uOWKoeS8muiuruaYjuehruaPkOWHuu+8muKRoOa3seWMluWcn+WcsOOAgeWKs+WKqOWKm+OAgei1hOacrOetieS8oOe7n+imgee0oOaUuemdqe+8jOenr+aegeWfueiCsuWjruWkp+aKgOacr+OAgeaVsOaNruOAgeeOr+Wig+adg+ebiuetieaWsOWei+imgee0oO+8jOWdmuaMgeWboOWcsOWItuWunOOAgeWIhuexu+aWveetlu+8iOaOkumZpEHjgIFE77yJ77yb4pGh5a6h6K6u6YCa6L+H44CK5YWz5LqO5rex5YyW5pWw5a2X5pS/5bqc5bu66K6+6ZuG57qm5YyW5pS56Z2p55qE6Iul5bmy5o6q5pa944CL44CK5rGf6KW/55yB5pWw5a2X5pS/5bqc5bu66K6+566h55CG5Yqe5rOV44CL77yM56qB5Ye64oCc566h55So44CB6ZuG57qm44CB6auY5pWI44CB5a6J5YWo4oCd5Y6f5YiZ77yM57uf56255biD5bGA5bu66K6+6L+Q57u077yI5o6S6ZmkQ++8ie+8jOaJk+mAoOazm+WcqOWPr+WPiuOAgeaZuuaFp+S+v+aNt+OAgeWFrOW5s+aZruaDoOeahOaVsOWtl+WMluacjeWKoeS9k+ezu++8iELpobnmraPnoa7vvInjgIIiLCAiZmFzdF9tZXRob2QiOiAi5rGf6KW/5pWw5a2X5pS/5bqc6auY6aKR6ICD54K55YWz6ZSu6K+N77ya6ZuG57qm5YyW5pS56Z2pICsg5Zub5Y6f5YiZ77yI566h55So44CB6ZuG57qm44CB6auY5pWI44CB5a6J5YWo77yJKyDmlrDlnovopoHntKDvvIjmioDmnK/jgIHmlbDmja7jgIHnjq/looPmnYPnm4rvvInjgIIiLCAibW9kdWxlIjogImNvbW1vbl9zZW5zZSIsICJtb2R1bGVfbmFtZSI6ICLluLjor4bliKTmlq0iLCAicXVlc3Rpb25fdHlwZSI6ICLmsZ/opb/nnIHmg4UiLCAidGFyZ2V0X3NlY29uZHMiOiAzNX0sICJUQVJHLTIwMjYxMjEwLTAxIjogeyJhbnN3ZXIiOiAiQSIsICJrbm93bGVkZ2VfcG9pbnQiOiAi4oCc5Y2B5LqU5LqU4oCd6KeE5YiS57qy6KaB5LiD5aSn5Li76KaB55uu5qCH5LmL6aaWIiwgImV4cGxhbmF0aW9uIjogIuazqOaEj+WMuuWIhuKAnOWNgeS6lOS6lOKAneinhOWIkue6suimgeeahOS4pOS4quKAnOesrOS4gOKAne+8muKRoOS9jeWxheS4g+Wkp+S4u+imgeebruagh+S5i+mmlueahOaYr+KAnOmrmOi0qOmHj+WPkeWxleWPluW+l+aYvuiRl+aIkOaViOKAne+8iOacrOmimOmAiUHvvInvvJvikaHmkYblnKjlkITpobnmiJjnlaXku7vliqHnrKzkuIDkvY3nmoTmmK/igJzlu7rorr7njrDku6PljJbkuqfkuJrkvZPns7vvvIzlt6nlm7rlo67lpKflrp7kvZPnu4/mtY7moLnln7rigJ3vvIjor4rmlq3ljbfnrKwx6aKY6ICD54K577yJ44CCIiwgImZhc3RfbWV0aG9kIjogIuWvueavlOaIkOWvueiusOW/hu+8muOAkOS4u+imgeebruagh+mmluS9jeOAkT0g6auY6LSo6YeP5Y+R5bGV5Y+W5b6X5pi+6JGX5oiQ5pWI77yb44CQ5oiY55Wl5Lu75Yqh6aaW5L2N44CRPSDlu7rorr7njrDku6PljJbkuqfkuJrkvZPns7vvvIzlt6nlm7rlo67lpKflrp7kvZPnu4/mtY7moLnln7rjgIIiLCAibW9kdWxlIjogInBvbGl0aWNhbF90aGVvcnkiLCAibW9kdWxlX25hbWUiOiAi5pS/5rK755CG6K66IiwgInF1ZXN0aW9uX3R5cGUiOiAi6YeN6KaB5Lya6K6u5LiO5paH5Lu2IiwgInRhcmdldF9zZWNvbmRzIjogMzV9LCAiVEFSRy0yMDI2MTIxMC0wMiI6IHsiYW5zd2VyIjogIkEiLCAia25vd2xlZGdlX3BvaW50IjogIuS4reWbveW8j+eOsOS7o+WMluaImOeVpeW6leW6p+KAnOWFreW8oOe9keKAneW7uuiuviIsICJleHBsYW5hdGlvbiI6ICLmoLnmja7mlrDljY7npL4yMDI25bm0MTLmnIjmnYPlqIHmiqXpgZPvvIzmsLTnvZHjgIHmlrDlnovnlLXnvZHjgIHnrpflipvnvZHjgIHmlrDkuIDku6PpgJrkv6HnvZHjgIHln47luILlnLDkuIvnrqHnvZHjgIHnianmtYHnvZHvvIzigJzlha3lvKDnvZHigJ3op4TliJLlu7rorr7mmK/lpK/lrp7kuK3lm73lvI/njrDku6PljJbmiJjnlaXlupXluqfnmoTlhbPplK7kuYvnrZbjgIIiLCAiZmFzdF9tZXRob2QiOiAi5Y+j6K+A6YCf6K6w4oCc5YWt5byg572R4oCd77ya5rC044CB55S177yI5paw5Z6L77yJ44CB566X77yI566X5Yqb77yJ44CB6YCa77yI5paw5LiA5Luj6YCa5L+h77yJ44CB566h77yI5Z+O5biC5Zyw5LiL566h572R77yJ44CB54mp77yI54mp5rWB77yJ44CCIiwgIm1vZHVsZSI6ICJwb2xpdGljYWxfdGhlb3J5IiwgIm1vZHVsZV9uYW1lIjogIuaUv+ayu+eQhuiuuiIsICJxdWVzdGlvbl90eXBlIjogIuaXtuaUv+aUv+ayuyIsICJ0YXJnZXRfc2Vjb25kcyI6IDM1fSwgIlRBUkctMjAyNjEyMTAtMDMiOiB7ImFuc3dlciI6ICJBIiwgImtub3dsZWRnZV9wb2ludCI6ICLmjIfku6Por43lvLrmjYbnu5Hmj5DpgJ/vvIjigJzov5nkuIDmgpborrrigJ3mjIfku6PooZTmjqXvvIkiLCAiZXhwbGFuYXRpb24iOiAi56ys5LiA5q2l55yL6aaW5Y+l4pGh5oiW4pGj77ya4pGh5LuL57uN4oCc5Z+65bGC5Y+w6LSm6K6+56uL55qE5Yid6KG34oCd77yM5byV5Ye65qC45b+D6K+d6aKY77yM6YCC5ZCI5L2c6aaW5Y+l77yb4pGj5o+P6L+w6LSf6Z2i546w6LGh77yM5bqU5Zyo4pGg6L2s5oqY5LmL5ZCO77yM5o6S6ZmkQuOAgUTjgILnrKzkuozmraXmipPlvLrmjIfku6PmjYbnu5HvvJrikaLlj6Xlh7rnjrDigJznoLTop6Pov5nkuIDmgpborrrigJ3vvIzliY3mloflv4XpobvntKfpgrvmj5Dlh7rigJzmgpborrrigJ3nmoTikaXlj6XvvIjigJzlh7rnjrDkuobigKbigKbmsrvnkIbmgpborrrigJ3vvInvvIzmlYXikaXikaLlv4XpobvntKflr4bnm7jov57vvIzmjpLpmaRD77yI4pGi5Zyo4pGl5YmN77yJ77yM55u05o6l56eS6YCJQeOAgiIsICJmYXN0X21ldGhvZCI6ICLmjpLluo/mj5DpgJ/pk4HlvovvvJrnu53kuI3ku47lpLTpobror7s25Y+l77yB5YWI55yL6YCJ6aG56aaW5Y+l77yI4pGhdnPikaPmjpJCL0TvvInvvIzlho3miavkuIDnnLzmjIfku6Por43ikaLigJzov5nkuIDmgpborrrigJ3nm7TmjqXplIHmrbvikaXikaLmjYbnu5HvvIwyMOenkuWGheW/heWHuuetlOahiOOAgiIsICJtb2R1bGUiOiAidmVyYmFsIiwgIm1vZHVsZV9uYW1lIjogIuiogOivreeQhuino+S4juihqOi+viIsICJxdWVzdGlvbl90eXBlIjogIuivreWPpeaOkuW6jyIsICJ0YXJnZXRfc2Vjb25kcyI6IDUwfSwgIlRBUkctMjAyNjEyMTAtMDQiOiB7ImFuc3dlciI6ICJBIiwgImtub3dsZWRnZV9wb2ludCI6ICLkuoznuqfovqjmnpDvvJrniannkIbmnoTmiJDljp/mnZDmlpkgdnMg6K6+6K6h5Zu+57q4L+S+neaNriIsICJleHBsYW5hdGlvbiI6ICLpopjlubLpgLvovpHvvJrnlKjigJzliLvliIDigJ3vvIjliqDlt6Xlt6XlhbfvvInlr7nigJznn7PmnZDigJ3vvIjmnoTmiJDmiJDlk4HnmoTniannkIbljp/mnZDmlpnvvInov5vooYzpm5XnkKLvvIzliLbmiJDigJzmta7pm5XigJ3vvIjlt6XoibrmiJDlk4HvvInvvIzkuJTnn7PmnZDnm7TmjqXmnoTmiJDmta7pm5XmnKzkvZPjgIJB6aG555So4oCc5Yio5a2Q4oCd77yI5Yqg5bel5bel5YW377yJ5a+54oCc5pyo5p2Q4oCd77yI54mp55CG5Y6f5p2Q5paZ77yJ6L+b6KGM5Yqg5bel77yM5Yi25oiQ4oCc5bGP6aOO4oCd77yI5bel6Im65oiQ5ZOB77yJ77yM5LiU5pyo5p2Q55u05o6l5p6E5oiQ5bGP6aOO5pys5L2T44CCROmhueaYr+mrmOmikeW5suaJsOmhue+8jOKAnOWbvue6uOKAneaYr+iuvuiuoeS+neaNruiAjOmdnuaehOaIkOWkp+WOpueahOeJqeeQhuWOn+adkOaWme+8m0Lpobnmo4vosLHmmK/orrDlvZXvvJtD6aG554Wk54Kt5piv54eD5paZ6ICM6Z2e5p6E5oiQ6JK45rG955qE5Y6f5paZ44CCIiwgImZhc3RfbWV0aG9kIjogIuexu+avlOS6jOe6p+i+qOaekOW/heafpeKAnOeJqeeQhuaehOaIkOaAp+KAne+8muefs+adkOWcqOa1rumblemHjOOAgeacqOadkOWcqOWxj+mjjumHjO+8iOmAiUHvvInvvJvlm77nurjkuI3lnKjlpKfljqblopnkvZPph4zjgIHkuZDosLHkuI3lnKjpn7PkuZDlo7Dms6Lph4zvvIjnp5LmjpJEL0LvvInjgIIiLCAibW9kdWxlIjogInJlYXNvbmluZyIsICJtb2R1bGVfbmFtZSI6ICLliKTmlq3mjqjnkIYiLCAicXVlc3Rpb25fdHlwZSI6ICLnsbvmr5TmjqjnkIYiLCAidGFyZ2V0X3NlY29uZHMiOiAzNX0sICJUQVJHLTIwMjYxMjEwLTA1IjogeyJhbnN3ZXIiOiAiQiIsICJrbm93bGVkZ2VfcG9pbnQiOiAi5YmK5byx6K666K+B4oCU4oCU5Zug5p6c5YCS572u5pyA5by65YmK5byxIiwgImV4cGxhbmF0aW9uIjogIumimOW5suiuuueCue+8muW4uOWOu+WbvuS5pummhuivu+e6uOi0qOS5pu+8iOWboO+8ieKGkiDlu7bnvJPorrDlv4blipvoobDpgIDjgIHlvpfliIbpq5jvvIjmnpzvvInjgIJC6aG55oyH5Ye64oCc6K6w5b+G5Yqb5pys6Lqr5aW977yI5p6c77yJ4oaSIOaJjeiDveWdmuaMgeWOu+ivu+e6uOi0qOS5pu+8iOWboO+8ieKAne+8jOWxnuS6juWJiuW8seWKm+W6puacgOW8uueahOKAnOWboOaenOWAkue9ruKAne+8jOebtOaOpeaOqOe/u+mimOW5suWboOaenOaWueWQkeOAgkHpobnigJzpobrkvr/mlaPmraXigJ3omb3mnInlvLHku5blm6Dlq4znlpHvvIzkvYblipvluqbov5zkuI3lpoJC6aG55Zug5p6c5YCS572u77ybQ+OAgUTkuLrml6DlhbPpobnjgIIiLCAiZmFzdF9tZXRob2QiOiAi5Zug5p6c6K666K+B54mi6K6w5Yqb5bqm56ys5LiA6aG65L2N77ya44CQ5Zug5p6c5YCS572u44CR5LiA5Ye677yM56eS5p2A5LiA5YiH44CQ5Y+m5pyJ5LuW5Zug44CR77yBIiwgIm1vZHVsZSI6ICJyZWFzb25pbmciLCAibW9kdWxlX25hbWUiOiAi5Yik5pat5o6o55CGIiwgInF1ZXN0aW9uX3R5cGUiOiAi6YC76L6R5Yik5patIiwgInRhcmdldF9zZWNvbmRzIjogNDV9LCAiVEFSRy0yMDI2MTIxMC0wNiI6IHsiYW5zd2VyIjogIkIiLCAia25vd2xlZGdlX3BvaW50IjogIuaViOeOh+avlOS+i+Wei+W3peeoi+mXrumimOKAlOKAlOebtOaOpeaMieavlOS+i+ezu+aVsOi1i+WAvCIsICJleHBsYW5hdGlvbiI6ICLnm7TmjqXmjInmlYjnjofmr5TotYvnlLI9M+OAgeS5mT0044CB5LiZPTXjgILnlLLjgIHkuZnlkIjkvZw25bCP5pe25a6M5oiQ5bel5L2c6YePID0gKDMrNCnDlzYgPSA0MuOAguWboDQy5a+55bqU5YWo6YOo5Y235a6X55qEIDcvMTDvvIzmlYXmr48gMS8xMCDlr7nlupTlt6XkvZzph48gPSA0MsO3NyA9IDbvvIzliankvZkgMy8xMCDnmoTlt6XkvZzph48gPSA2w5czID0gMTjjgILnlLHkuJnvvIjmlYjnjoc177yJ5Y2V54us5a6M5oiQ6L+Y6ZyAIDE4w7c1ID0gMy4277yI5bCP5pe277yJ44CCIiwgImZhc3RfbWV0aG9kIjogIuingeaViOeOh+avlOebtOaOpei1i+WAvCAz44CBNOOAgTXvvIzov57mgLvlt6XkvZzph4/pg73kuI3nlKjmsYLvvJo35Lu95a+55bqUICgzKzQpw5c2ID0gNDIg4oaSIDHku709NiDihpIg5YmpM+S7vT0xOCDihpIgMTjDtzUgPSAzLjblsI/ml7bvvIwyNeenkuW/g+eul+e7k+adn++8gSIsICJtb2R1bGUiOiAicXVhbnRpdGF0aXZlIiwgIm1vZHVsZV9uYW1lIjogIuaVsOmHj+WFs+ezuyIsICJxdWVzdGlvbl90eXBlIjogIuW3peeoi+mXrumimCIsICJ0YXJnZXRfc2Vjb25kcyI6IDU1fSwgIlRBUkctMjAyNjEyMTAtMDciOiB7ImFuc3dlciI6ICJCIiwgImtub3dsZWRnZV9wb2ludCI6ICLliIbmrrXmiZPmipjliKnmtqbnjofigJTigJTliqDmnYPlubPlnYfnp5LmnYDms5UiLCAiZXhwbGFuYXRpb24iOiAi55So5YiG5q615Yqg5p2D5bmz5Z2H5rOV77ya5YmNODAl6ZSA6YeP5Yip5ram546H5Li6ICs1MCXvvJvlkI4yMCXplIDph4/mjInlrprku7flha3mipjlh7rllK7vvIzllK7ku7fkuLrmiJDmnKznmoQgMS41w5cwLjYgPSAwLjnvvIzljbPliKnmtqbnjofkuLogLTEwJeOAguWboOatpOaVtOS9k+WunumZheWIqea2pueOhyA9IDgwJcOXNTAlICsgMjAlw5coLTEwJSkgPSA0MCUgLSAyJSA9IDM4JeOAgiIsICJmYXN0X21ldGhvZCI6ICLmi5Lnu53liJfmlrnnqIvvvIHmipjlkI7liKnmtqbnjocgPSAxLjXDlzAuNiAtIDEgPSAtMTAl77yM5oC75Yip5ram546HID0gMC44w5c1MCUgKyAwLjLDlygtMTAlKSA9IDM4Je+8jDIw56eS5b+F5Ye677yBIiwgIm1vZHVsZSI6ICJxdWFudGl0YXRpdmUiLCAibW9kdWxlX25hbWUiOiAi5pWw6YeP5YWz57O7IiwgInF1ZXN0aW9uX3R5cGUiOiAi57uP5rWO5Yip5ramIiwgInRhcmdldF9zZWNvbmRzIjogNTV9LCAiVEFSRy0yMDI2MTIxMC0wOCI6IHsiYW5zd2VyIjogIkIiLCAia25vd2xlZGdlX3BvaW50IjogIueZvuWMluWIhumAn+eul+WinumVv+mHj++8iDI1LjAlID0gMS8077yJIiwgImV4cGxhbmF0aW9uIjogIueOsOacn+mHjyA9IDE4OTDkur/lhYPvvIzlkIzmr5Tlop7pgJ8gciA9IDI1LjAlID0gMS8044CC55Sx55m+5YyW5YiG5YWs5byP77yM5aKe6ZW/6YePID0g546w5pyf6YePIMO3IChuICsgMSkgPSAxODkwIMO3ICg0ICsgMSkgPSAxODkwIMO3IDUgPSAzNzjvvIjkur/lhYPvvInjgILms6jmhI9E6aG5NDcyLjXkur/lhYPmmK/or6/nrpcgMTg5MMOXMjUlIOeahOmZt+mYseOAgiIsICJmYXN0X21ldGhvZCI6ICJyID0gMjUlID0gMS80IOKGkiDlop7ph48gPSDnjrDmnJ/DtzUgPSAxODkww5cyw7cxMCA9IDM3OO+8jDEw56eS5b+D566X77yM57ud5LiN5YiX56uW5byP56Gs6ZmkIDEuMjXvvIEiLCAibW9kdWxlIjogImRhdGFfYW5hbHlzaXMiLCAibW9kdWxlX25hbWUiOiAi6LWE5paZ5YiG5p6QIiwgInF1ZXN0aW9uX3R5cGUiOiAi5aKe6ZW/6YePIiwgInRhcmdldF9zZWNvbmRzIjogNDV9LCAiVEFSRy0yMDI2MTIxMC0wOSI6IHsiYW5zd2VyIjogIkEiLCAia25vd2xlZGdlX3BvaW50IjogIuS4pOacn+avlOmHjeWPmOWMluaWueWQkeS4juW3ruWAvOenkuadgO+8iOW3ruWAvOW/heWwj+S6jnxhLWJ877yJIiwgImV4cGxhbmF0aW9uIjogIumDqOWIhu+8iOaWsOiDvea6kOijheWkh+WItumAoOS4muWinuWKoOWAvO+8ieWinumAnyBhID0gMjUuMCXvvIzmlbTkvZPvvIjlhajnnIHpq5jmlrDmioDmnK/kuqfkuJrlop7liqDlgLzvvInlop7pgJ8gYiA9IDE2Ljcl44CC4pGg5ZugIGEgPiBi77yM5q+U6YeN5LiK5Y2H77yM5o6S6ZmkQuOAgUTvvJvikaHkuKTmnJ/mr5Tph43lj5jljJbluYXluqblv4XlsI/kuo4gfGEgLSBifCA9IHwyNS4wJSAtIDE2LjclfCA9IDguM+S4queZvuWIhueCue+8jOebtOaOpeaOkumZpEPvvIg4LjPkuKrnmb7liIbngrnmmK/lop7pgJ/lt67pmbfpmLHvvIHvvInvvIznp5LpgIlB44CC57K+56Gu6aqM566X77yaMzAuMCUgw5cgOC4zJSDDtyAxLjI1IOKJiCAyLjDkuKrnmb7liIbngrnjgIIiLCAiZmFzdF9tZXRob2QiOiAi5LiT5YWL56ysMTTpopjlkIznsbvpmbfpmLHvvJrikaAgYSgyNSUpID4gYigxNi43JSkg4oaSIOS4iuWNh++8m+KRoSDmr5Tph43lt67lv4XlsI/kuo4gfGEtYnwoOC4z5Liq55m+5YiG54K5KSDihpIg56eS5p2A5o6S6ZmkQ+mAiUHvvIzogJfml7bkuI3otoXov4cxNeenku+8gSIsICJtb2R1bGUiOiAiZGF0YV9hbmFseXNpcyIsICJtb2R1bGVfbmFtZSI6ICLotYTmlpnliIbmnpAiLCAicXVlc3Rpb25fdHlwZSI6ICLmr5Tph43pl67popgiLCAidGFyZ2V0X3NlY29uZHMiOiA0NX0sICJUQVJHLTIwMjYxMjEwLTEwIjogeyJhbnN3ZXIiOiAiQiIsICJrbm93bGVkZ2VfcG9pbnQiOiAi55m+5YyW5YiG5Z+65pyf77yIMTYuNyXiiYgxLzbjgIExMCU9MS8xMO+8ieS4juS4pOacn+avlOmHjeWumuaAp+WIpOaWrSIsICJleHBsYW5hdGlvbiI6ICJB6aG56ZSZ6K+v77yaciA9IDEwJSA9IDEvMTDvvIzlop7ph48gPSAyMjAwIMO3ICgxMCsxKSA9IDIwMOS6v+WFgyA8IDIyMOS6v+WFg++8m0LpobnmraPnoa7vvJoyMDI25bm06auY5paw5oqA5pyv5Lqn5Lia5aKe5Yqg5YC8NjMwMOS6v+WFg++8jHIgPSAxNi43JSDiiYggMS8277yM5pWFMjAyNeW5tOWfuuacn+mHjyDiiYggNjMwMCDDtyAoMSArIDEvNikgPSA2MzAwIMOXIDYvNyA9IDU0MDDkur/lhYPvvJtD6aG56ZSZ6K+v77ya6auY5paw5oqA5pyv5Lqn5Lia5aKe6YCf77yIMTYuNyXvvIk+IOinhOS4iuW3peS4muWinumAn++8iDguMiXvvInvvIzmr5Tph43pq5jkuo7kuIrlubTvvJtE6aG56ZSZ6K+v77ya55Sx56ysOOmimOefpeWinumHj+S4ujM3OOS6v+WFg++8jOaVhTIwMjXlubTln7rmnJ8gPSAxODkwIC0gMzc4ID0gMTUxMuS6v+WFgyA+IDE1MDDkur/lhYPjgIIiLCAiZmFzdF9tZXRob2QiOiAi5YWI55yLQ++8iDE2LjclPjguMiXmr5Tph43kuIrljYfvvIznp5LmjpLvvInjgIHlho3nnItB77yIMjIwMMO3MTE9MjAw77yM56eS5o6S77yJ44CBROWkjeeUqOS4iumimCAxODkwLTM3OD0xNTEy77yI56eS5o6S77yJ77yMQueUqCAxNi43JeKJiDEvNiDihpIgNjMwMMOXNi83PTU0MDAg56eS6aqM77yBIiwgIm1vZHVsZSI6ICJkYXRhX2FuYWx5c2lzIiwgIm1vZHVsZV9uYW1lIjogIui1hOaWmeWIhuaekCIsICJxdWVzdGlvbl90eXBlIjogIue7vOWQiOWIhuaekCIsICJ0YXJnZXRfc2Vjb25kcyI6IDY1fSwgIkRJQUctMjAyNy0wMSI6IHsiYW5zd2VyIjogIkIiLCAia25vd2xlZGdlX3BvaW50IjogIuKAnOWNgeS6lOS6lOKAneinhOWIkue6suimgeaImOeVpeS7u+WKoeaOkuW6jyIsICJleHBsYW5hdGlvbiI6ICLmoLnmja7mlrDljY7npL4yMDI25bm05p2D5aiB5oql6YGT77yM5Zyo4oCc5Y2B5LqU5LqU4oCd6KeE5YiS57qy6KaB5Lit77yM4oCc5bu66K6+546w5Luj5YyW5Lqn5Lia5L2T57O777yM5bep5Zu65aOu5aSn5a6e5L2T57uP5rWO5qC55Z+64oCd5pGG5Zyo5ZCE6aG55oiY55Wl5Lu75Yqh55qE56ys5LiA5L2N77yM5L2T546w5LqG5Z2a5oyB5oqK5Y+R5bGV57uP5rWO55qE552A5Yqb54K55pS+5Zyo5a6e5L2T57uP5rWO5LiK55qE5oiY55Wl5a+85ZCR44CCIiwgImZhc3RfbWV0aG9kIjogIueJouiusOKAnOWNgeS6lOS6lOKAneinhOWIkue6suimgeS4pOWkp+KAnOesrOS4gOKAne+8muS4g+Wkp+S4u+imgeebruagh+mmluS9jeaYr+KAnOmrmOi0qOmHj+WPkeWxleWPluW+l+aYvuiRl+aIkOaViOKAne+8jOaImOeVpeS7u+WKoemmluS9jeaYr+KAnOW7uuiuvueOsOS7o+WMluS6p+S4muS9k+ezu++8jOW3qeWbuuWjruWkp+WunuS9k+e7j+a1juagueWfuuKAneOAgiIsICJtb2R1bGUiOiAicG9saXRpY2FsX3RoZW9yeSIsICJtb2R1bGVfbmFtZSI6ICLmlL/msrvnkIborroiLCAicXVlc3Rpb25fdHlwZSI6ICLph43opoHkvJrorq7kuI7mlofku7YiLCAidGFyZ2V0X3NlY29uZHMiOiA0MH0sICJESUFHLTIwMjctMDIiOiB7ImFuc3dlciI6ICJCIiwgImtub3dsZWRnZV9wb2ludCI6ICLovqnor4HlkKblrprop4LkuI7mlrDml6fliqjog73ovazmjaIiLCAiZXhwbGFuYXRpb24iOiAi4oCc5LiN6IO95Zac5paw5Y6M5pen44CB5oqK5Lyg57uf5Lqn5Lia5LyY5Yq/5Lii5o6J4oCd5by66LCD5pei6KaB5reY5rGw6JC95ZCO5Lqn6IO977yM5Y+I6KaB5L+d55WZ5ZKM5Y+R5oms5Lyg57uf5Lqn5Lia55qE5pei5pyJ5LyY5Yq/77yM5L2T546w55qE5piv6L6p6K+B5ZCm5a6a6KeC55qE5a6e6LSo4oCU4oCU4oCc5oms5byD4oCd77yI5pei5YWL5pyN5Y+I5L+d55WZ77yJ44CCQemhueKAnOW9u+W6leaKm+W8g+KAneWxnuS6juW9ouiAjOS4iuWtpuWQpuWumuingu+8m0Ppobnlv73op4bkvKDnu5/kuqfkuJrvvIzkuI7popjlubLnm7jlj43vvJtE6aG54oCc6YeP5Y+Y5b+F54S25byV6LW36LSo5Y+Y4oCd6KGo6L+w6ZSZ6K+v77yM6YeP5Y+Y5b+F6aG76L6+5Yiw5LiA5a6a56iL5bqm77yI5bqm77yJ5omN5Lya5byV6LW36LSo5Y+Y44CCIiwgImZhc3RfbWV0aG9kIjogIuaUv+ayu+eQhuiuuuWTsuWtpuS5oOmimOaOkumUmeWPo+ivgO+8muingeKAnOW9u+W6leaKm+W8g+KAneKAnOWPqumcgOKAneKAnOW/heeEtuW8lei1t++8iOaXoOadoeS7tu+8ieKAneWFiOWIkuaOie+8jOe0p+aJo+KAnOaXouKApuKApuWPiOKApuKApi/kv53nlZnkvJjlir8r5Yib5paw4oCd56eS6ZSB4oCc6L6p6K+B5ZCm5a6a77yI5oms5byD77yJ4oCd44CCIiwgIm1vZHVsZSI6ICJwb2xpdGljYWxfdGhlb3J5IiwgIm1vZHVsZV9uYW1lIjogIuaUv+ayu+eQhuiuuiIsICJxdWVzdGlvbl90eXBlIjogIumprOWFi+aAneS4u+S5ieWfuuacrOWOn+eQhiIsICJ0YXJnZXRfc2Vjb25kcyI6IDQ1fSwgIkRJQUctMjAyNy0wMyI6IHsiYW5zd2VyIjogIkIiLCAia25vd2xlZGdlX3BvaW50IjogIuaxn+ilv+ecgeWItumAoOS4mumHjeeCueS6p+S4mumTvueOsOS7o+WMluW7uuiuvuKAnDEyNjnigJ3ooYzliqjorqHliJIiLCAiZXhwbGFuYXRpb24iOiAi5qC55o2u44CK5rGf6KW/55yB5Yi26YCg5Lia6YeN54K55Lqn5Lia6ZO+546w5Luj5YyW5bu66K6+4oCcMTI2OeKAneihjOWKqOiuoeWIku+8iDIwMjPigJQyMDI25bm077yJ44CL5Y+KMjAyNuW5tOaxn+ilv+ecgeaUv+W6nOW3peS9nOaKpeWRiu+8jOKAnDEyNjnigJ3ljbPvvJoxMuadoeWItumAoOS4mumHjeeCueS6p+S4mumTvueOsOS7o+WMluawtOW5s+WFqOmdouaPkOWNh++8jOaJk+mAoDbkuKrnu7zlkIjlrp7lipvlkoznq57kuonlipvlvLrnmoTlhYjov5vliLbpgKDkuJrpm4bnvqTvvIzlhajnnIHop4TmqKHku6XkuIrlt6XkuJrokKXkuJrmlLblhaXlubTlnYflop7plb85JeW3puWPs+OAgiIsICJmYXN0X21ldGhvZCI6ICLorrDlv4bplJrngrnvvJrigJwxMumTviArIDbpm4bnvqQgKyDop4TkuIrlt6XkuJrokKXmlLY5JeKAneOAgiIsICJtb2R1bGUiOiAiY29tbW9uX3NlbnNlIiwgIm1vZHVsZV9uYW1lIjogIuW4uOivhuWIpOaWrSIsICJxdWVzdGlvbl90eXBlIjogIuaxn+ilv+ecgeaDhSIsICJ0YXJnZXRfc2Vjb25kcyI6IDM1fSwgIkRJQUctMjAyNy0wNCI6IHsiYW5zd2VyIjogIkIiLCAia25vd2xlZGdlX3BvaW50IjogIuOAiuihjOaUv+WkhOe9muazleOAi+ihjOaUv+WkhOe9muiuvuWumuadgyIsICJleHBsYW5hdGlvbiI6ICLjgIrooYzmlL/lpITnvZrms5XjgIvnrKzljYHmnaHop4TlrprvvJrigJzms5Xlvovlj6/ku6Xorr7lrprlkITnp43ooYzmlL/lpITnvZrjgILpmZDliLbkurrouqvoh6rnlLHnmoTooYzmlL/lpITnvZrvvIzlj6rog73nlLHms5Xlvovorr7lrprjgILigJ3ooYzmlL/ms5Xop4Tlj6/ku6Xorr7lrprpmaTpmZDliLbkurrouqvoh6rnlLHku6XlpJbnmoTooYzmlL/lpITnvZrvvJvlnLDmlrnmgKfms5Xop4Tlj6/ku6Xorr7lrprpmaTpmZDliLbkurrouqvoh6rnlLHjgIHlkIrplIDokKXkuJrmiafnhafku6XlpJbnmoTooYzmlL/lpITnvZrjgIIiLCAiZmFzdF9tZXRob2QiOiAi6auY6aKR5rOV5p2h6Zi25qKv5Y+j6K+A77ya5rOV5b6L5YWo6IO95LiU54us5Y2g4oCc6ZmQ5Yi25Lq66Lqr6Ieq55Sx4oCd77yb6KGM5pS/5rOV6KeE57y64oCc5Lq66Lqr4oCd77yb5Zyw5pa55oCn5rOV6KeE57y64oCc5Lq66LqrK+WQiumUgOiQpeS4muaJp+eFp+KAneOAgiIsICJtb2R1bGUiOiAiY29tbW9uX3NlbnNlIiwgIm1vZHVsZV9uYW1lIjogIuW4uOivhuWIpOaWrSIsICJxdWVzdGlvbl90eXBlIjogIuazleW+i+W4uOivhiIsICJ0YXJnZXRfc2Vjb25kcyI6IDM1fSwgIkRJQUctMjAyNy0wNSI6IHsiYW5zd2VyIjogIkEiLCAia25vd2xlZGdlX3BvaW50IjogIuWvueW6lOivreWig+S4juWbuuWumuaQremFjei+qOaekCIsICJleHBsYW5hdGlvbiI6ICLnrKzkuIDnqbrlr7nlupTliY3mlofigJzlpLTnl5vljLvlpLTjgIHohJrnl5vljLvohJrigJ3vvIjlj6rmsrvmoIfkuI3msrvmnKzvvInvvIzmlYXlupTloavlhaXlvLrosIPku47moLnmnKzkuIrop6PlhrPpl67popjnmoTigJzmoIfmnKzlhbzmsrvigJ3vvJvigJzkuIDoubTogIzlsLHigJ3kvqfph43ml7bpl7Tnn63kuIDmraXmiJDlip/vvIzigJzkuovljYrlip/lgI3igJ3kvqfph43mlYjnjofvvIzigJzmjInpg6jlsLHnj63igJ3kvqfph43lvqrluo/muJDov5vvvIzlnYfkuI3lr7nlupTigJzmsrvmoIfkuI3msrvmnKzigJ3jgILnrKzkuoznqbrigJzlrp7njrDku47igJjooqvliqjlupTku5jigJnlkJHigJjkuLvliqjmsrvnkIbigJnnmoTot6jotorigJ3or63kuYnnp6/mnoHkuJTmkK3phY3lvpflvZPjgIIiLCAiZmFzdF9tZXRob2QiOiAi5YWI5oqT5by66Kej6YeK5o+Q56S66K+N4oCc5aS055eb5Yy75aS044CB6ISa55eb5Yy76ISa4oCd6ZSB5a6a5Y+N5LmJ5a+55bqU6K+N4oCc5qCH5pys5YW85rK74oCd77yM5YaN55So56ys5LqM56m64oCc5LuO5L2O6Zi25Yiw6auY6Zi255qE5q2j5ZCR6L2s5Y+Y4oCd56eS5o6SQi9DL0TjgIIiLCAibW9kdWxlIjogInZlcmJhbCIsICJtb2R1bGVfbmFtZSI6ICLoqIDor63nkIbop6PkuI7ooajovr4iLCAicXVlc3Rpb25fdHlwZSI6ICLpgLvovpHloavnqboiLCAidGFyZ2V0X3NlY29uZHMiOiA0NX0sICJESUFHLTIwMjctMDYiOiB7ImFuc3dlciI6ICJCIiwgImtub3dsZWRnZV9wb2ludCI6ICLmraPlj43lr7nmr5Tnu5PmnoTkuI7lsL7lj6XlkK/npLrmj5DngrwiLCAiZXhwbGFuYXRpb24iOiAi5paH5q616YCa6L+H5q2j5Y+N5a+55q+U5bGV5byA77ya5Y+N6Z2i5oyH5Ye65L6d6LWW6KGl6LS05ZKM55+t5pyf6JCl6ZSA44CB57y65LmP5paH5YyW5LiO5pyN5Yqh5pSv5pKR55qE4oCc572R57qi6aG555uu4oCd6Zq+5Lul5oyB5LmF77yb5q2j6Z2i5oyH5Ye65rex6ICV5paH5YyW44CB5oyB57ut5YaF5a656L+t5Luj5LiO5Y+j56KR56ev57Sv55qE6aG555uu6IO95a6e546w4oCc6ZW/57qi4oCd44CC5Zug5q2k5oC757uT5ZCv56S65bqU5YyF5ZCr4oCc5pGS5byD55+t5pyf5rWB6YePL+ihpei0tOaAnee7tOKAneS4juKAnOazqOmHjeaWh+WMluWGheaguOS4juacjeWKoeWTgei0qOS7peWunueOsOmVv+aViOWPkeWxleKAne+8jELpobnmnIDlhajpnaLlh4bnoa7jgIJB6aG55LiO5paH5oSP55u45oKW77ybQ+mhueaXoOerr+avlOi+g+S4lOS7peWBj+amguWFqO+8m0TpobnigJzllK/kuIDlh7rot6/igJ3ov4fkuo7nu53lr7njgIIiLCAiZmFzdF9tZXRob2QiOiAi5q2j5Y+N5a+55q+U57uT5p6E5om+5Li75peo77ya5ZCm5a6a5YmN5paH55eF54G277yI55+t5pyf5rWB6YePL+ihpei0tO+8iSsg6IKv5a6a5ZCO5paH6Imv5pa577yI5paH5YyW5YaF5qC4K+acjeWKoei/reS7o++8ie+8jOWQjOaXtuenkuadgOWQq+KAnOWUr+S4gOKAneeahOe7neWvuemAiemhuUTjgIIiLCAibW9kdWxlIjogInZlcmJhbCIsICJtb2R1bGVfbmFtZSI6ICLoqIDor63nkIbop6PkuI7ooajovr4iLCAicXVlc3Rpb25fdHlwZSI6ICLkuK3lv4PnkIbop6MiLCAidGFyZ2V0X3NlY29uZHMiOiA1NX0sICJESUFHLTIwMjctMDciOiB7ImFuc3dlciI6ICJBIiwgImtub3dsZWRnZV9wb2ludCI6ICLlhbPogZTor43mjYbnu5HkuI7mjIfku6Por43ooZTmjqUiLCAiZXhwbGFuYXRpb24iOiAi5a+55q+U6aaW5Y+l4pGh5ZKM4pGk77ya4pGh5LiL5a6a5LmJ5byP5byV5Ye66K+d6aKY4oCc5pWw5a2X5YyW6L2s5Z6L5bm26Z2e4oCm4oCm4oCd77yM6YCC5ZCI5L2c5Li66aaW5Y+l77yb4pGk4oCc5Zyo5a6e6ZmF5o6o6L+b5Lit4oCd5bGe5LqO5bGV5byA6K666L+w77yM5LiN6YCC5ZCI5pS+4pGh5YmN77yM5o6S6ZmkQuOAgUTjgILlho3nnIvikaHlkI7mjqXikaPov5jmmK/ikaTvvJrikaHlj6XigJzlubbpnZ7nroDljZXlnLDigKbigKbigJ3vvIzikaPlj6XigJznm7jlj43vvIzlroPmmK/kuIDpobnigKbigKbigJ3kuI7ikaHlj6XmnoTmiJDntKflr4bnmoTlj43lkJHlubbliJfmjYbnu5HvvIzmlYXikaHikaPlv4Xpobvnm7jov57vvIzmjpLpmaRD44CC6aqM6K+BQemhue+8muKRoeKRo+eVjOWumuacrOi0qOKGkuKRpOKRoOaMh+WHuuKAnOmHjeW7uuiuvui9u+i/kOiQpeKAnemXrumimOKGkuKRouaPkOWHuuWvueetluKGkuKRpeKAnOWboOatpOKAneaAu+e7k+ivhOS7t+agh+WHhu+8jOmAu+i+keS4peWvhuOAgiIsICJmYXN0X21ldGhvZCI6ICLmjpLluo/popjmipPigJzlvLrmjYbnu5HigJ3vvJrikaHigJzlubbpnZ7igKbigKbigJ0r4pGj4oCc55u45Y+N77yM5a6D5piv4oCm4oCm4oCd55u05o6l6ZSB5a6a4pGh4pGj5o2G57uR77yM57uT5ZCI6aaW5Y+l54m55b6B4pGh5YWI5LqO4pGk77yMMTXnp5LlhoXlh7rnrZTmoYjjgIIiLCAibW9kdWxlIjogInZlcmJhbCIsICJtb2R1bGVfbmFtZSI6ICLoqIDor63nkIbop6PkuI7ooajovr4iLCAicXVlc3Rpb25fdHlwZSI6ICLor63lj6XmjpLluo8iLCAidGFyZ2V0X3NlY29uZHMiOiA2MH0sICJESUFHLTIwMjctMDgiOiB7ImFuc3dlciI6ICJDIiwgImtub3dsZWRnZV9wb2ludCI6ICLopoHku7bmi4bliIbms5XvvIjliY3mj5DmnaHku7Yr5Y6f5ZugK+e7k+aenO+8iSIsICJleHBsYW5hdGlvbiI6ICLlrprkuYnmoLjlv4PopoHku7bvvJrvvIgx77yJ5YmN5o+Q77ya5bey5YW35aSH5Z+65pys572R57uc5o6l5YWl5p2h5Lu25ZKM5pm66IO957uI56uv77yb77yIMu+8ieWOn+WboO+8muaVsOWtl+e0oOWFu+OAgeS9v+eUqOS5oOaDr+S4juW6lOeUqOWcuuaZr+W3ruW8gu+8m++8iDPvvInnu5PmnpzvvJrliKnnlKjmlbDlrZfmioDmnK/ojrflj5bmnLrkvJrkuI7nuqLliKnlh7rnjrDliIbljJbjgIJB6aG55bCa5pyq6KaG55uW5Z+656uZ77yM5bGe5LqO4oCc5o6l5YWl6bi/5rKf77yI5LiA57qn6bi/5rKf77yJ4oCd77yM5LiN5ruh6Laz5YmN5o+Q77ybQumhueaXoOWKm+i0ree9ruiuvuWkh++8jOS4jea7oei2s+WJjeaPkO+8m0Tpobnns7vmnI3liqHlmajmioDmnK/mlYXpmpzvvIzml6DnvqTkvZPkvb/nlKjntKDlhbvliIbljJbvvJtD6aG55Lik5L2N6ICB5Lq65Z2H5bey5o6l5YWl5a695bim5bm25pyJ5pm66IO95omL5py677yM5Zug5L2/55So6IO95Yqb5LiO5bqU55So5Zy65pmv5beu5byC5a+86Ie05pS/5Yqh5pyN5Yqh57qi5Yip6I635Y+W5YiG5YyW77yM5a6M5YWo56ym5ZCI5a6a5LmJ44CCIiwgImZhc3RfbWV0aG9kIjogIuWumuS5ieWIpOaWreaKk+KAnOWJjeaPkOmZkOWumuivjeKAne+8muWIkuWHuuKAnOW3suWFt+Wkh+e9kee7nOaOpeWFpeS4jue7iOerr+KAne+8jOebtOaOpeenkuaOkkHvvIjmsqHln7rnq5nvvInjgIFC77yI5Lmw5LiN6LW36K6+5aSH77yJ44CBRO+8iOWuleacuuaVhemanO+8ieOAgiIsICJtb2R1bGUiOiAicmVhc29uaW5nIiwgIm1vZHVsZV9uYW1lIjogIuWIpOaWreaOqOeQhiIsICJxdWVzdGlvbl90eXBlIjogIuWumuS5ieWIpOaWrSIsICJ0YXJnZXRfc2Vjb25kcyI6IDU1fSwgIkRJQUctMjAyNy0wOSI6IHsiYW5zd2VyIjogIkEiLCAia25vd2xlZGdlX3BvaW50IjogIuS4ieivjeWvueW6lOWFs+ezu++8iOadkOaWmSA6IOi9veS9kyA6IOaIkOWTge+8iSIsICJleHBsYW5hdGlvbiI6ICLpopjlubLpgLvovpHlhbPns7vvvJrlsIbigJznrJTloqjigJ3vvIjkuablhpkv57uY5Yi25p2Q5paZ77yJ5L2c55So5LqO4oCc5a6j57q44oCd77yI5bmz6Z2i6L295L2T77yJ77yM5Yib5L2c5Ye64oCc5Lmm5rOV4oCd77yI6Im65pyv5L2c5ZOB77yJ44CCQemhueWwhuKAnOminOaWmeKAne+8iOe7mOWItuadkOaWme+8ieS9nOeUqOS6juKAnOeUu+W4g+KAne+8iOW5s+mdoui9veS9k++8ie+8jOWIm+S9nOWHuuKAnOayueeUu+KAne+8iOiJuuacr+S9nOWTge+8ie+8jOWFs+ezu+WujOWFqOS4gOiHtOOAgkLpobnkuZDosLHmmK/mvJTlpY/kvp3mja7jgIHpkqLnkLTmmK/kuZDlmajvvIzpnZ7mnZDmlpnkuI7ovb3kvZPvvJtD44CBROesrOS4ieivjeS4uuS6uuiAjOmdnuiJuuacr+S9nOWTgeOAgiIsICJmYXN0X21ldGhvZCI6ICLpgKDlj6Xms5XvvJrnlKjjgJDor40x44CR5Zyo44CQ6K+NMuOAkeS4iuWIm+S9nOOAkOivjTPjgJHvvIzlhYjnnIvor40z5piv5ZCm5Li65L2c5ZOB77yI5o6SQ+OAgUTvvInvvIzlho3ovqjor40x5piv5ZCm5Li65raI6ICX5oCn5Yib5L2c5p2Q5paZ77yI5o6SQu+8ieOAgiIsICJtb2R1bGUiOiAicmVhc29uaW5nIiwgIm1vZHVsZV9uYW1lIjogIuWIpOaWreaOqOeQhiIsICJxdWVzdGlvbl90eXBlIjogIuexu+avlOaOqOeQhiIsICJ0YXJnZXRfc2Vjb25kcyI6IDM1fSwgIkRJQUctMjAyNy0xMCI6IHsiYW5zd2VyIjogIkMiLCAia25vd2xlZGdlX3BvaW50IjogIuWJiuW8seiuuuivgeKAlOKAlOWPpuacieS7luWboCIsICJleHBsYW5hdGlvbiI6ICLpopjlubLorrrngrnvvJrmva7msZDovabpgZPvvIjlm6DvvInihpIgNuadoeS4u+W5sumBk+aXqemrmOWzsOmAmuihjOaViOeOh+aYvuiRl+aPkOWNh++8iOaenO+8ieOAgkPpobnmjIflh7rlkIzmnJ/lubPooYzlvIDpgJrkuKTmnaHlnLDpk4HmlrDnur/lubbliIbmtYHov5HkuInmiJDml6npq5jls7Dnp4HlrrbovabvvIzlsZ7kuo7lhbjlnovnmoTigJzlj6bmnInku5blm6DigJ3vvIznm7TmjqXliYrlvLHigJzmva7msZDovabpgZPmmK/kuLvopoHljp/lm6DigJ3nmoTlm6DmnpzlvZLlm6DjgIJB6aG55raJ5Y+K5pma6auY5bOw77yM5LiO5pep6auY5bOw6K666aKY5peg5YWz77ybQumhueKAnOWIneacn+WBtuaciei/n+e8k+KAneWJiuW8seWKm+W6puaegeW8se+8m0TpobnlsZ7kuo7nsbvmr5TliqDlvLrjgIIiLCAiZmFzdF9tZXRob2QiOiAi5Zug5p6c6K666K+B5YmK5byx5LyY5YWI57qn77ya5Zug5p6c5YCS572uID4g5YiH5pat6IGU57O7ID4g5Y+m5pyJ5LuW5Zug44CC6KeB5Yiw4oCc5ZCM5pyf5Y+m5LiA6YeN5aSn5Y+Y6YeP55u05o6l5L2c55So5LqO57uT5p6c4oCd77yI5Zyw6ZOB5YiG5rWB5LiJ5oiQ5a6i5rWB77yJ77yM55u05o6l6YCJQ+OAgiIsICJtb2R1bGUiOiAicmVhc29uaW5nIiwgIm1vZHVsZV9uYW1lIjogIuWIpOaWreaOqOeQhiIsICJxdWVzdGlvbl90eXBlIjogIumAu+i+keWIpOaWrSIsICJ0YXJnZXRfc2Vjb25kcyI6IDYwfSwgIkRJQUctMjAyNy0xMSI6IHsiYW5zd2VyIjogIkIiLCAia25vd2xlZGdlX3BvaW50IjogIue7meWumuWujOW3peaXtumXtOWei+W3peeoi+mXrumimOKAlOKAlOacgOWwj+WFrOWAjeaVsOi1i+WAvOazlSIsICJleHBsYW5hdGlvbiI6ICLotYvlt6XkvZzmgLvph4/kuLoxMuWSjDE155qE5pyA5bCP5YWs5YCN5pWwNjDjgILliJnnlLLmlYjnjocgPSA2MMO3MTIgPSA177yM5LmZ5pWI546HID0gNjDDtzE1ID0gNOOAguS4pOenkeWupOWQiOS9nDTlpKnlrozmiJDnmoTlt6XkvZzph4/kuLogKDUrNCnDlzQgPSAzNu+8jOWJqeS9meW3peS9nOmHj+S4uiA2MC0zNiA9IDI044CC5LmZ56eR5a6k5Y2V54us5a6M5oiQ5Ymp5L2Z5bel5L2c6L+Y6ZyAIDI0w7c0ID0gNu+8iOWkqe+8ieOAgiIsICJmYXN0X21ldGhvZCI6ICLigJznu5nlrprlrozlt6Xml7bpl7TigJ3np5LnlKjotYvlgLzms5XvvJrorr7mgLvph48gPSBsY20oMTIsMTUpID0gNjAg4oaSIOaViOeOhzXlkow0IOKGkiDlkIjkvZw05aSp5bmyMzYg4oaSIOWJqTI0w7c0ID0gNuWkqe+8jDMw56eS5YaF5b+F5ou/5YiG44CCIiwgIm1vZHVsZSI6ICJxdWFudGl0YXRpdmUiLCAibW9kdWxlX25hbWUiOiAi5pWw6YeP5YWz57O7IiwgInF1ZXN0aW9uX3R5cGUiOiAi5bel56iL6Zeu6aKYIiwgInRhcmdldF9zZWNvbmRzIjogNjV9LCAiRElBRy0yMDI3LTEyIjogeyJhbnN3ZXIiOiAiQiIsICJrbm93bGVkZ2VfcG9pbnQiOiAi5YiG5q615omT5oqY6ZSA5ZSu4oCU4oCU6LWL5YC85rOVL+WKoOadg+W5s+Wdh+azlSIsICJleHBsYW5hdGlvbiI6ICLmlrnms5XkuIDvvIjotYvlgLzms5XvvInvvJrorr7mr4/ku7bmiJDmnKwxMOWFg++8jOWFsemHh+i0rTEw5Lu277yM5oC75oiQ5pysMTAw5YWD44CC5Y6f5a6a5Lu35Li6IDEww5cxLjQgPSAxNOWFg+OAguWJjTbku7bplIDllK7pop3kuLogNsOXMTQgPSA4NOWFg++8m+WJqeS9mTTku7bmiZPlhavmipjllK7ku7fkuLogMTTDlzAuOCA9IDExLjLlhYPvvIzplIDllK7pop3kuLogNMOXMTEuMiA9IDQ0LjjlhYPjgILmgLvplIDllK7pop0gPSA4NCs0NC44ID0gMTI4LjjlhYPvvIzlrp7pmYXliKnmtqbnjocgPSAoMTI4LjgtMTAwKcO3MTAwID0gMjguOCXjgILmlrnms5XkuozvvIjliqDmnYPlubPlnYfvvInvvJrliY02MCXliKnmtqbnjoc0MCXvvIzlkI40MCXliKnmtqbnjofkuLogMS40w5cwLjggLSAxID0gMTIl77yM57u85ZCI5Yip5ram546HID0gNjAlw5c0MCUgKyA0MCXDlzEyJSA9IDI0JSArIDQuOCUgPSAyOC44JeOAgiIsICJmYXN0X21ldGhvZCI6ICLliIbmrrXliKnmtqbnm7TmjqXliqDmnYPlubPlnYfvvJrljp/liKnmtqY0MCXvvIzlhavmipjlkI4gMS40w5cwLjgtMSA9IDEyJe+8jOWGjeeulyAwLjbDlzQwJSArIDAuNMOXMTIlID0gMjguOCXvvIzml6Dpobvorr7mnKrnn6XmlbDjgIIiLCAibW9kdWxlIjogInF1YW50aXRhdGl2ZSIsICJtb2R1bGVfbmFtZSI6ICLmlbDph4/lhbPns7siLCAicXVlc3Rpb25fdHlwZSI6ICLnu4/mtY7liKnmtqYiLCAidGFyZ2V0X3NlY29uZHMiOiA3NX0sICJESUFHLTIwMjctMTMiOiB7ImFuc3dlciI6ICJCIiwgImtub3dsZWRnZV9wb2ludCI6ICLnmb7ljJbliIbpgJ/nrpflop7plb/ph4/vvIgxMi41JSA9IDEvOO+8iSIsICJleHBsYW5hdGlvbiI6ICLlt7Lnn6XnjrDmnJ/ph48gPSAxMjYw5Lq/5YWD77yM5aKe6ZW/546HIHIgPSAxMi41JSA9IDEvOOOAguagueaNrueZvuWMluWIhuWFrOW8j++8jOWinumVv+mHjyA9IOeOsOacn+mHjyDDtyAobiArIDEpID0gMTI2MCDDtyAoOCArIDEpID0gMTI2MCDDtyA5ID0gMTQw77yI5Lq/5YWD77yJ44CC5rOo5oSPQ+mhuTE1Ny415Lq/5YWD5piv6K+v55SoIDEyNjDDlzEyLjUlIOS6p+eUn+eahOWFuOWei+mZt+mYseOAgiIsICJmYXN0X21ldGhvZCI6ICLop4EgciA9IDEyLjUlIOenkui9rCAxLzjvvIzlop7plb/ph48gPSDnjrDmnJ/DtyhuKzEpID0gMTI2MMO3OSA9IDE0MO+8jDEw56eS5b+D566X5a6M5oiQ44CCIiwgIm1vZHVsZSI6ICJkYXRhX2FuYWx5c2lzIiwgIm1vZHVsZV9uYW1lIjogIui1hOaWmeWIhuaekCIsICJxdWVzdGlvbl90eXBlIjogIuWinumVv+mHjyIsICJ0YXJnZXRfc2Vjb25kcyI6IDU1fSwgIkRJQUctMjAyNy0xNCI6IHsiYW5zd2VyIjogIkEiLCAia25vd2xlZGdlX3BvaW50IjogIuS4pOacn+avlOmHjeWPmOWMluaWueWQkeS4juW5heW6puWFrOW8jyIsICJleHBsYW5hdGlvbiI6ICLpg6jliIbvvIjpq5jmioDmnK/liLbpgKDkuJrlop7liqDlgLzvvInlop7plb/njocgYSA9IDE0LjAl77yM5pW05L2T77yI6KeE5qih5Lul5LiK5bel5Lia5aKe5Yqg5YC877yJ5aKe6ZW/546HIGIgPSA3LjUl44CC5ZugIGEgPiBi77yM5q+U6YeN5LiK5Y2H77yM5o6S6ZmkQuOAgUTjgILkuKTmnJ/mr5Tph43lt67lgLwgPSAoQS9CKSDDlyAoYSAtIGIpIC8gKDEgKyBhKSA9IDIyLjQlIMOXICgxNC4wJSAtIDcuNSUpIC8gKDEgKyAxNC4wJSkgPSAyMi40JSDDlyA2LjUlIC8gMS4xNCDiiYggMS4yOOS4queZvuWIhueCue+8iOe6pjEuM+S4queZvuWIhueCue+8ie+8jOS4lOW/heeEtuWwj+S6jiB8YSAtIGJ8ID0gNi415Liq55m+5YiG54K577yM5o6S6ZmkQ++8jOmAiUHjgIIiLCAiZmFzdF9tZXRob2QiOiAi5Lik5pyf5q+U6YeN56eS5p2A5Lik5q2l5rOV77ya4pGgIGEoMTQlKSA+IGIoNy41JSkg4oaSIOS4iuWNh++8iOaOkkLjgIFE77yJ77yb4pGhIOW3ruWAvOW/heWwj+S6jiB8YS1ifCA9IDYuNeS4queZvuWIhueCue+8iOebtOaOpeaOkkPpgIlB77yJ77yM5YWo56iL5YWN57K+566X77yBIiwgIm1vZHVsZSI6ICJkYXRhX2FuYWx5c2lzIiwgIm1vZHVsZV9uYW1lIjogIui1hOaWmeWIhuaekCIsICJxdWVzdGlvbl90eXBlIjogIuavlOmHjemXrumimCIsICJ0YXJnZXRfc2Vjb25kcyI6IDY1fSwgIkRJQUctMjAyNy0xNSI6IHsiYW5zd2VyIjogIkIiLCAia25vd2xlZGdlX3BvaW50IjogIuWfuuacn+mHj+OAgeeOr+avlOWfuuacn+OAgeS4pOacn+WIqea2pueOh+avlOi+g+S4juWSjOW3ruaOqOeulyIsICJleHBsYW5hdGlvbiI6ICJB6aG56ZSZ6K+v77ya55Sx56ysMTPpopjnn6Xlop7plb/ph4/kuLoxNDDkur/lhYPvvIzmlYUyMDI15bm05YmN5LiJ5a2j5bqm5Z+65pyf6JCl5pS2ID0gMTI2MCAtIDE0MCA9IDExMjDkur/lhYMgPCAxMTUw5Lq/5YWD77ybQumhueato+ehru+8muesrOS4ieWto+W6puiQpeaUtjQ1MOS6v+WFg++8jOeOr+avlOesrOS6jOWto+W6puWinumVvzEyLjUl77yI5Y2zMS8477yJ77yM5pWF56ys5LqM5a2j5bqm6JCl5pS2ID0gNDUwIMO3ICgxICsgMS84KSA9IDQ1MCDDlyA4LzkgPSA0MDDkur/lhYPvvJtD6aG56ZSZ6K+v77ya5Yip5ram5oC76aKd5aKe6YCf77yIMTYuMCXvvIk+IOiQpeS4muaUtuWFpeWinumAn++8iDEyLjUl77yJ77yM5pWF6JCl5Lia5pS25YWl5Yip5ram546H6auY5LqO5LiK5bm05ZCM5pyf77ybROmhuemUmeivr++8muesrOS4gOWto+W6puiQpeaUtiA9IOWJjeS4ieWto+W6pjEyNjAgLSDnrKzkuInlraPluqY0NTAgLSDnrKzkuozlraPluqY0MDAgPSA0MTDkur/lhYMg4omgIDQyMOS6v+WFg+OAgiIsICJmYXN0X21ldGhvZCI6ICLnu7zlkIjliIbmnpDlhYjmjJHigJzkuI3pnIDlpI3mnYLorqHnrpfigJ3nmoTpgInpobnvvIjlpoJD55u05o6l5q+U5aKe6YCfMTYlPjEyLjUl56eS5o6S77yMQuingTEyLjUlPTEvOOebtOaOpSA0NTDDlzgvOSA9IDQwMCDnp5LpqozvvInvvIzlubblpI3nlKjliY3popjnrpflh7rnmoQxNDDkur/lhYPnp5LmjpJB44CCIiwgIm1vZHVsZSI6ICJkYXRhX2FuYWx5c2lzIiwgIm1vZHVsZV9uYW1lIjogIui1hOaWmeWIhuaekCIsICJxdWVzdGlvbl90eXBlIjogIue7vOWQiOWIhuaekCIsICJ0YXJnZXRfc2Vjb25kcyI6IDg1fX0="
+}
