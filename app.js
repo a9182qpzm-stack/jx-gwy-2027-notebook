@@ -431,6 +431,7 @@
     const q = paper.questions[st.currentIndex];
     if (!q) return;
 
+    renderPauseGuard();
     const g = st.gradedRecord;
     const gradeMap = {};
     if (g && Array.isArray(g.details)) g.details.forEach(d => { gradeMap[d.question_id] = d; });
@@ -890,7 +891,11 @@
   // Event listeners
   document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', () => switchTab(b.getAttribute('data-tab'))));
   document.getElementById('btn-toggle-timer').addEventListener('click', () => timerRunning ? pauseClock() : startClock());
-  document.getElementById('btn-resume-guard').addEventListener('click', startClock);
+  document.getElementById('btn-resume-guard').addEventListener('click', () => {
+    const st = getDraft(getPaper());
+    if (st && st.gradedRecord) { renderPauseGuard(); return; }
+    startClock();
+  });
   document.getElementById('paper-select').addEventListener('change', (e) => {
     pauseClock();
     activePaperId = e.target.value;
