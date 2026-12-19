@@ -65,17 +65,25 @@
   }
 
   function todayStr() {
-    const d = new Date();
-    const y = d.getFullYear();
-    const m = String(d.getMonth() + 1).padStart(2, '0');
-    const day = String(d.getDate()).padStart(2, '0');
-    return `${y}-${m}-${day}`;
+    const cn = new Date(Date.now() + 8 * 3600 * 1000);
+    return `${cn.getUTCFullYear()}-${String(cn.getUTCMonth() + 1).padStart(2, '0')}-${String(cn.getUTCDate()).padStart(2, '0')}`;
   }
 
   function addDays(days) {
-    const d = new Date();
-    d.setDate(d.getDate() + days);
-    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    const cn = new Date(Date.now() + (8 + days * 24) * 3600 * 1000);
+    return `${cn.getUTCFullYear()}-${String(cn.getUTCMonth() + 1).padStart(2, '0')}-${String(cn.getUTCDate()).padStart(2, '0')}`;
+  }
+
+  function normalizeSheetDate(val) {
+    if (!val) return '';
+    const s = String(val).trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
+    const d = new Date(s);
+    if (!isNaN(d.getTime())) {
+      const cn = new Date(d.getTime() + 8 * 3600 * 1000);
+      return `${cn.getUTCFullYear()}-${String(cn.getUTCMonth() + 1).padStart(2, '0')}-${String(cn.getUTCDate()).padStart(2, '0')}`;
+    }
+    return s.slice(0, 10);
   }
 
   function decodeVault() {
@@ -237,7 +245,7 @@
           knowledge_point: String(r.knowledge_point || ''),
           wrong_count: Number(r.wrong_count || 1),
           review_stage: Number(r.review_stage || 0),
-          next_review_date: String(r.next_review_date || '').slice(0, 10),
+          next_review_date: normalizeSheetDate(r.next_review_date),
           status: String(r.status || 'active'),
           error_reason: String(r.error_reasons || '').split(';').filter(Boolean).pop() || '概念不清',
           user_note: String(r.user_note || ''),
@@ -262,9 +270,9 @@
         }));
       }
 
-      // Hydrate completed papers from cloud attempts
-      hydrateCompletedPapersFromAttempts();
+      // Rebuild dynamic paper list first, then hydrate completed papers from cloud attempts
       rebuildPaperList();
+      hydrateCompletedPapersFromAttempts();
       saveLocal();
 
       badge.textContent = '● 已直连个人 Google 表格（自动同步）';
@@ -311,6 +319,15 @@
       const recs = sessMap[latestSid];
       const existing = state.drafts[pid];
       if (existing && existing.retaking) return;
+
+      if (pid.startsWith('ERR-REVIEW-')) {
+        const livePaper = papers.find(p => p.paper_id === pid);
+        const recIds = new Set(recs.map(r => r.question_id));
+        if (livePaper && !livePaper.questions.every(q => recIds.has(q.question_id))) {
+          if (existing && existing.gradedRecord) delete state.drafts[pid];
+          return;
+        }
+      }
 
       const answers = {};
       const perQMs = {};
