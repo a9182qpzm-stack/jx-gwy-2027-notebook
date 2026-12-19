@@ -200,7 +200,7 @@
     badge.className = 'badge badge-warn';
     try {
       const sep = cloudCfg.url.includes('?') ? '&' : '?';
-      const url = `${cloudCfg.url}${sep}action=bootstrap&token=${encodeURIComponent(cloudCfg.token || '')}`;
+      const url = `${cloudCfg.url}${sep}action=bootstrap&token=${encodeURIComponent(cloudCfg.token || '')}&_ts=${Date.now()}`;
       const res = await fetch(url, { method: 'GET' });
       const data = await res.json();
       if (data.status !== 'ok') throw new Error(data.error || '云端校验失败');
@@ -1018,7 +1018,7 @@
   // Boot
   (async function init() {
     loadLocal();
-    const res = await fetch('./data/catalog.json', { cache: 'no-store' });
+    const res = await fetch('./data/catalog.json?v=20261219165310', { cache: 'no-store' });
     CATALOG = await res.json();
     rebuildPaperList();
     renderAll();
