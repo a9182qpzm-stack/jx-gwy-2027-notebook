@@ -4,7 +4,7 @@
  * 一次性部署步骤（约 60 秒）：
  * 1. 打开你的 Google 表格《2027年江西省公务员考试数字化备考总表》
  * 2. 顶部菜单点击「扩展程序」→「Apps 脚本」
- * 3. 删除默认代码，将本文件全部内容粘贴进去，修改下方 SYNC_TOKEN 为你自己设定的同步口令（如 "jx2027"）
+ * 3. 删除默认代码，将本文件全部内容粘贴进去，修改下方 SYNC_TOKEN 为你自己设定的同步口令（如 "your-custom-pin"）
  * 4. 点击右上角「部署」→「新建部署」→ 类型选「Web 应用」：
  *    - 执行身份：我（你的 Google 账号）
  *    - 谁可以访问：所有人（放心，所有读写都必须验证你设定的 SYNC_TOKEN 口令）
@@ -12,7 +12,7 @@
  * 6. 打开你的 GitHub Pages 在线备考本，点顶部「连接 Google 表格」，粘贴网址和口令即可永久免复制自动同步！
  */
 
-const SYNC_TOKEN = 'CHANGE_ME_TO_YOUR_PIN'; // ← 请改为你自己的口令，例如 'jx2027'
+const SYNC_TOKEN = 'CHANGE_ME_TO_YOUR_PIN'; // ← 请改为你自己的口令，例如 'your-custom-pin'
 const INTERVALS_DAYS = [1, 3, 7, 15, 30];
 
 function jsonResponse(obj) {
