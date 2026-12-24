@@ -1018,7 +1018,7 @@
   // Boot
   (async function init() {
     loadLocal();
-    const res = await fetch('./data/catalog.json?v=20261223141937', { cache: 'no-store' });
+    const res = await fetch('./data/catalog.json?v=20261224111708', { cache: 'no-store' });
     CATALOG = await res.json();
     rebuildPaperList();
     renderAll();
